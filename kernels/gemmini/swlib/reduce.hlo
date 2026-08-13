@@ -1,0 +1,15 @@
+HloModule reduce, entry_computation_layout={(s8[16,16])->s32[1,16]}
+
+region_add {
+  lhs = s32[] parameter(0)
+  rhs = s32[] parameter(1)
+  ROOT result = s32[] add(lhs, rhs)
+}
+
+ENTRY main {
+  A = s8[16,16] parameter(0)
+  A32 = s32[16,16] convert(A)
+  zero = s32[] constant(0)
+  reduced = s32[16] reduce(A32, zero), dimensions={0}, to_apply=region_add
+  ROOT result = s32[1,16] reshape(reduced)
+}

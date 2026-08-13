@@ -1,0 +1,27 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[1,128],f32[128,128],f32[128,128],f32[1,128],f32[1,128],f32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.5 = f32[1,128] parameter(0)
+  Arg_0.3 = f32[1,128] parameter(1)
+  Arg_0.16 = f32[1,128] parameter(2)
+  Arg_0.14 = f32[128,128] parameter(3)
+  broadcast.6 = f32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  Arg_0.1 = f32[128,128] parameter(4)
+  broadcast.17 = f32[128,128] broadcast(Arg_0.16), dimensions={0,1}
+  convert.15 = f32[128,128] convert(Arg_0.14)
+  Arg_0.12 = f32[1,128] parameter(5)
+  Arg_0.9 = f32[1,128] parameter(6)
+  multiply.7 = f32[128,128] multiply(broadcast.4, broadcast.6)
+  convert.2 = f32[128,128] convert(Arg_0.1)
+  subtract.18 = f32[128,128] subtract(convert.15, broadcast.17)
+  broadcast.13 = f32[128,128] broadcast(Arg_0.12), dimensions={0,1}
+  broadcast.10 = f32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  multiply.8 = f32[128,128] multiply(convert.2, multiply.7)
+  multiply.19 = f32[128,128] multiply(broadcast.13, subtract.18)
+  add.11 = f32[128,128] add(multiply.8, broadcast.10)
+  add.20 = f32[128,128] add(add.11, multiply.19)
+  convert.21 = f32[128,128] convert(add.20)
+  Arg_0.0 = f32[128,128] parameter(7)
+  ROOT add.22 = f32[128,128] add(Arg_0.0, convert.21)
+}

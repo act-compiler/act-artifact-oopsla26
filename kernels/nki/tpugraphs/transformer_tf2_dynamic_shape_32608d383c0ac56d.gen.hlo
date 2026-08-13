@@ -1,0 +1,45 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],pred[1,128],f32[1,128],pred[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],s32[1,128])->f32[128]}
+
+reduce_add_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.23 = f32[1,128] parameter(0)
+  Arg_0.21 = f32[1,128] parameter(1)
+  Arg_0.17 = pred[1,128] parameter(2)
+  Arg_0.12 = f32[1,128] parameter(3)
+  Arg_0.7 = pred[1,128] parameter(4)
+  broadcast.24 = f32[128,128] broadcast(Arg_0.23), dimensions={0,1}
+  broadcast.22 = f32[128,128] broadcast(Arg_0.21), dimensions={0,1}
+  broadcast.18 = pred[128,128] broadcast(Arg_0.17), dimensions={0,1}
+  Arg_0.19 = f32[1,128] parameter(5)
+  Arg_0.14 = f32[128,128] parameter(6)
+  broadcast.13 = f32[128,128] broadcast(Arg_0.12), dimensions={0,1}
+  broadcast.11 = pred[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  Arg_0.9 = f32[1,128] parameter(7)
+  select.25 = f32[128,128] select(broadcast.18, broadcast.22, broadcast.24)
+  broadcast.20 = f32[128,128] broadcast(Arg_0.19), dimensions={0,1}
+  select.15 = f32[128,128] select(broadcast.11, broadcast.13, Arg_0.14)
+  broadcast.10 = f32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  broadcast.8 = pred[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  Arg_0.28 = f32[1,128] parameter(8)
+  select.26 = f32[128,128] select(broadcast.18, broadcast.20, select.25)
+  select.16 = f32[128,128] select(broadcast.8, broadcast.10, select.15)
+  broadcast.29 = f32[128,128] broadcast(Arg_0.28), dimensions={0,1}
+  add.27 = f32[128,128] add(select.16, select.26)
+  subtract.30 = f32[128,128] subtract(add.27, broadcast.29)
+  Arg_0.4 = s32[1,128] parameter(9)
+  constant.33 = f32[1,128] constant(4)
+  exponential.31 = f32[128,128] exponential(subtract.30)
+  broadcast.5 = s32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  iota.3 = s32[128,128] iota(), iota_dimension=0
+  broadcast.34 = f32[128,128] broadcast(constant.33), dimensions={0,1}
+  convert.32 = f32[128,128] convert(exponential.31)
+  compare.6 = pred[128,128] compare(iota.3, broadcast.5), direction=LT
+  select.35 = f32[128,128] select(compare.6, convert.32, broadcast.34)
+  reduce_init_36 = f32[] constant(0)
+  ROOT reduce.36 = f32[128] reduce(select.35, reduce_init_36), dimensions={1}, to_apply=reduce_add_f32
+}

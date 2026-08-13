@@ -1,0 +1,14 @@
+HloModule xla_computation_unknown, entry_computation_layout={(s32[1,128],s32[1,128],s32[128,128],s32[1,128])->s32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.1 = s32[1,128] parameter(0)
+  Arg_0.4 = s32[1,128] parameter(1)
+  broadcast.2 = s32[128,128] broadcast(Arg_0.1), dimensions={0,1}
+  Arg_0.0 = s32[128,128] parameter(2)
+  Arg_0.7 = s32[1,128] parameter(3)
+  broadcast.5 = s32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  add.3 = s32[128,128] add(Arg_0.0, broadcast.2)
+  broadcast.8 = s32[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  add.6 = s32[128,128] add(add.3, broadcast.5)
+  ROOT add.9 = s32[128,128] add(add.6, broadcast.8)
+}

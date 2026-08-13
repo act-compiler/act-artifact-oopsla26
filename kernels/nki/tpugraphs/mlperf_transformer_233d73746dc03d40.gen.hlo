@@ -1,0 +1,9 @@
+HloModule xla_computation_unknown, entry_computation_layout={(u32[],f32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  constant.2 = u32[] constant(0)
+  Arg_0.1 = u32[] parameter(0)
+  Arg_0.0 = f32[128,128] parameter(1)
+  dslice_zero_3_0 = u32[] constant(0)
+  ROOT dynamic-slice.3 = f32[128,128] dynamic-slice(Arg_0.0, dslice_zero_3_0, constant.2), dynamic_slice_sizes={128,128}
+}

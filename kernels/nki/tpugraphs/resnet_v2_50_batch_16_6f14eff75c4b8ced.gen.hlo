@@ -1,0 +1,60 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.3 = f32[1,128] parameter(0)
+  Arg_0.6 = f32[1,128] parameter(1)
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  Arg_0.2 = f32[128,128] parameter(2)
+  Arg_0.9 = f32[1,128] parameter(3)
+  broadcast.7 = f32[128,128] broadcast(Arg_0.6), dimensions={0,1}
+  subtract.5 = f32[128,128] subtract(Arg_0.2, broadcast.4)
+  Arg_0.12 = f32[1,128] parameter(4)
+  broadcast.10 = f32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  multiply.8 = f32[128,128] multiply(subtract.5, broadcast.7)
+  constant.15 = f32[1,128] constant(4)
+  broadcast.13 = f32[128,128] broadcast(Arg_0.12), dimensions={0,1}
+  multiply.11 = f32[128,128] multiply(multiply.8, broadcast.10)
+  broadcast.16 = f32[128,128] broadcast(constant.15), dimensions={0,1}
+  add.14 = f32[128,128] add(multiply.11, broadcast.13)
+  Arg_0.46 = f32[1,128] parameter(5)
+  Arg_0.19 = f32[1,128] parameter(6)
+  maximum.17 = f32[128,128] maximum(add.14, broadcast.16)
+  broadcast.47 = f32[128,128] broadcast(Arg_0.46), dimensions={0,1}
+  Arg_0.45 = f32[128,128] parameter(7)
+  Arg_0.43 = f32[1,128] parameter(8)
+  constant.22 = f32[1,128] constant(4)
+  Arg_0.28 = f32[1,128] parameter(9)
+  broadcast.20 = f32[128,128] broadcast(Arg_0.19), dimensions={0,1}
+  compare.18 = pred[128,128] compare(broadcast.16, maximum.17), direction=LT
+  Arg_0.50 = f32[1,128] parameter(10)
+  subtract.48 = f32[128,128] subtract(Arg_0.45, broadcast.47)
+  broadcast.44 = f32[128,128] broadcast(Arg_0.43), dimensions={0,1}
+  Arg_0.40 = f32[1,128] parameter(11)
+  Arg_0.38 = f32[128,128] parameter(12)
+  broadcast.23 = f32[128,128] broadcast(constant.22), dimensions={0,1}
+  Arg_0.31 = f32[1,128] parameter(13)
+  broadcast.29 = f32[128,128] broadcast(Arg_0.28), dimensions={0,1}
+  Arg_0.25 = f32[1,128] parameter(14)
+  select.21 = f32[128,128] select(compare.18, broadcast.16, broadcast.20)
+  broadcast.51 = f32[128,128] broadcast(Arg_0.50), dimensions={0,1}
+  multiply.49 = f32[128,128] multiply(broadcast.44, subtract.48)
+  broadcast.41 = f32[128,128] broadcast(Arg_0.40), dimensions={0,1}
+  multiply.39 = f32[128,128] multiply(broadcast.23, Arg_0.38)
+  broadcast.32 = f32[128,128] broadcast(Arg_0.31), dimensions={0,1}
+  multiply.30 = f32[128,128] multiply(subtract.5, broadcast.29)
+  broadcast.26 = f32[128,128] broadcast(Arg_0.25), dimensions={0,1}
+  multiply.24 = f32[128,128] multiply(select.21, broadcast.23)
+  divide.52 = f32[128,128] divide(multiply.49, broadcast.51)
+  subtract.42 = f32[128,128] subtract(multiply.39, broadcast.41)
+  Arg_0.36 = f32[1,128] parameter(15)
+  divide.33 = f32[128,128] divide(multiply.30, broadcast.32)
+  subtract.27 = f32[128,128] subtract(multiply.24, broadcast.26)
+  Arg_0.0 = f32[1,128] parameter(16)
+  subtract.53 = f32[128,128] subtract(subtract.42, divide.52)
+  broadcast.37 = f32[128,128] broadcast(Arg_0.36), dimensions={0,1}
+  subtract.34 = f32[128,128] subtract(subtract.27, divide.33)
+  broadcast.1 = f32[128,128] broadcast(Arg_0.0), dimensions={0,1}
+  multiply.54 = f32[128,128] multiply(broadcast.37, subtract.53)
+  multiply.35 = f32[128,128] multiply(broadcast.1, subtract.34)
+  ROOT add.55 = f32[128,128] add(multiply.35, multiply.54)
+}

@@ -1,0 +1,57 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128])->pred[128]}
+
+reduce_and_pred {
+  lhs = pred[] parameter(0)
+  rhs = pred[] parameter(1)
+  ROOT sum = pred[] and(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.27 = f32[1,128] parameter(0)
+  Arg_0.25 = f32[1,128] parameter(1)
+  Arg_0.22 = f32[1,128] parameter(2)
+  Arg_0.20 = f32[1,128] parameter(3)
+  Arg_0.15 = f32[1,128] parameter(4)
+  Arg_0.13 = f32[1,128] parameter(5)
+  Arg_0.5 = f32[1,128] parameter(6)
+  Arg_0.3 = f32[1,128] parameter(7)
+  broadcast.28 = f32[128,128] broadcast(Arg_0.27), dimensions={0,1}
+  broadcast.26 = f32[128,128] broadcast(Arg_0.25), dimensions={0,1}
+  broadcast.23 = f32[128,128] broadcast(Arg_0.22), dimensions={0,1}
+  broadcast.21 = f32[128,128] broadcast(Arg_0.20), dimensions={0,1}
+  broadcast.16 = f32[128,128] broadcast(Arg_0.15), dimensions={0,1}
+  broadcast.14 = f32[128,128] broadcast(Arg_0.13), dimensions={0,1}
+  broadcast.6 = f32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  maximum.29 = f32[128,128] maximum(broadcast.26, broadcast.28)
+  minimum.24 = f32[128,128] minimum(broadcast.21, broadcast.23)
+  constant.8 = f32[1,128] constant(4)
+  minimum.17 = f32[128,128] minimum(broadcast.14, broadcast.16)
+  maximum.7 = f32[128,128] maximum(broadcast.4, broadcast.6)
+  Arg_0.35 = f32[1,128] parameter(8)
+  Arg_0.33 = f32[1,128] parameter(9)
+  subtract.30 = f32[128,128] subtract(minimum.24, maximum.29)
+  broadcast.9 = f32[128,128] broadcast(constant.8), dimensions={0,1}
+  subtract.18 = f32[128,128] subtract(maximum.7, minimum.17)
+  broadcast.36 = f32[128,128] broadcast(Arg_0.35), dimensions={0,1}
+  broadcast.34 = f32[128,128] broadcast(Arg_0.33), dimensions={0,1}
+  maximum.31 = f32[128,128] maximum(broadcast.9, subtract.30)
+  maximum.19 = f32[128,128] maximum(broadcast.9, subtract.18)
+  constant.39 = f32[1,128] constant(4)
+  add.37 = f32[128,128] add(broadcast.34, broadcast.36)
+  multiply.32 = f32[128,128] multiply(maximum.19, maximum.31)
+  broadcast.40 = f32[128,128] broadcast(constant.39), dimensions={0,1}
+  subtract.38 = f32[128,128] subtract(multiply.32, add.37)
+  add.41 = f32[128,128] add(subtract.38, broadcast.40)
+  constant.11 = f32[1,128] constant(4)
+  constant.44 = f32[1,128] constant(4)
+  divide.42 = f32[128,128] divide(multiply.32, add.41)
+  broadcast.12 = f32[128,128] broadcast(constant.11), dimensions={0,1}
+  compare.10 = pred[128,128] compare(maximum.7, broadcast.9), direction=LT
+  broadcast.45 = f32[128,128] broadcast(constant.44), dimensions={0,1}
+  select.43 = f32[128,128] select(compare.10, broadcast.12, divide.42)
+  constant.47 = pred[128,128] constant(2)
+  compare.46 = pred[128,128] compare(select.43, broadcast.45), direction=LT
+  reduce_init_48 = pred[] constant(1)
+  ROOT reduce.48 = pred[128] reduce(compare.46, reduce_init_48), dimensions={1}, to_apply=reduce_and_pred
+}

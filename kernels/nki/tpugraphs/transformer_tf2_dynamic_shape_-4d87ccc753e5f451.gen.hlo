@@ -1,0 +1,43 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],pred[1,128],f32[1,128],pred[1,128],f32[1,128],pred[1,128],f32[128,128],f32[1,128],pred[1,128],s32[1,128])->f32[128]}
+
+reduce_maximum_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] maximum(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.26 = f32[1,128] parameter(0)
+  Arg_0.24 = f32[1,128] parameter(1)
+  Arg_0.22 = pred[1,128] parameter(2)
+  Arg_0.13 = f32[1,128] parameter(3)
+  Arg_0.11 = pred[1,128] parameter(4)
+  broadcast.27 = f32[128,128] broadcast(Arg_0.26), dimensions={0,1}
+  broadcast.25 = f32[128,128] broadcast(Arg_0.24), dimensions={0,1}
+  broadcast.23 = pred[128,128] broadcast(Arg_0.22), dimensions={0,1}
+  Arg_0.20 = f32[1,128] parameter(5)
+  Arg_0.18 = pred[1,128] parameter(6)
+  Arg_0.15 = f32[128,128] parameter(7)
+  broadcast.14 = f32[128,128] broadcast(Arg_0.13), dimensions={0,1}
+  broadcast.12 = pred[128,128] broadcast(Arg_0.11), dimensions={0,1}
+  Arg_0.9 = f32[1,128] parameter(8)
+  Arg_0.7 = pred[1,128] parameter(9)
+  select.28 = f32[128,128] select(broadcast.23, broadcast.25, broadcast.27)
+  broadcast.21 = f32[128,128] broadcast(Arg_0.20), dimensions={0,1}
+  broadcast.19 = pred[128,128] broadcast(Arg_0.18), dimensions={0,1}
+  select.16 = f32[128,128] select(broadcast.12, broadcast.14, Arg_0.15)
+  broadcast.10 = f32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  broadcast.8 = pred[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  Arg_0.4 = s32[1,128] parameter(10)
+  constant.31 = f32[1,128] constant(4)
+  select.29 = f32[128,128] select(broadcast.19, broadcast.21, select.28)
+  select.17 = f32[128,128] select(broadcast.8, broadcast.10, select.16)
+  broadcast.5 = s32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  iota.3 = s32[128,128] iota(), iota_dimension=0
+  broadcast.32 = f32[128,128] broadcast(constant.31), dimensions={0,1}
+  add.30 = f32[128,128] add(select.17, select.29)
+  compare.6 = pred[128,128] compare(iota.3, broadcast.5), direction=LT
+  select.33 = f32[128,128] select(compare.6, add.30, broadcast.32)
+  reduce_init_34 = f32[] constant(-inf)
+  ROOT reduce.34 = f32[128] reduce(select.33, reduce_init_34), dimensions={1}, to_apply=reduce_maximum_f32
+}

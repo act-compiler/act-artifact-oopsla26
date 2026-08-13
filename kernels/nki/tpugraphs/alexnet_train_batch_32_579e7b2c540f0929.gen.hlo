@@ -1,0 +1,25 @@
+HloModule xla_computation_unknown, entry_computation_layout={(u32[1,128],f32[128,128])->f32[128]}
+
+reduce_add_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  constant.3 = u32[1,128] constant(4)
+  Arg_0.7 = u32[1,128] parameter(0)
+  iota.5 = u32[128,128] iota(), iota_dimension=0
+  broadcast.4 = u32[128,128] broadcast(constant.3), dimensions={0,1}
+  broadcast.8 = u32[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  shift-left.6 = u32[128,128] shift-left(broadcast.4, iota.5)
+  constant.12 = f32[1,128] constant(4)
+  and.9 = u32[128,128] and(shift-left.6, broadcast.8)
+  broadcast.13 = f32[128,128] broadcast(constant.12), dimensions={0,1}
+  Arg_0.11 = f32[128,128] parameter(1)
+  convert.10 = pred[128,128] convert(and.9)
+  constant.15 = f32[128,128] constant(2)
+  select.14 = f32[128,128] select(convert.10, Arg_0.11, broadcast.13)
+  reduce_init_16 = f32[] constant(0)
+  ROOT reduce.16 = f32[128] reduce(select.14, reduce_init_16), dimensions={1}, to_apply=reduce_add_f32
+}

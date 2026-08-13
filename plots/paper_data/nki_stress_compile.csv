@@ -1,0 +1,4 @@
+kernel,nodes,applier,extractor,csp_gen,csp_solve,rest
+brax_es_5b1adc97f1b71eda,150,121.65,99.36,38.52,23.34,10
+trax_lsh_attention_-3910965169621fb1,270,157.5,131.56,61.62,71.58,16
+brax_es_3e1dddbc5c437b26,390,178.45,148.95,95.48,86.5,20

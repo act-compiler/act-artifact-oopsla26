@@ -1,0 +1,38 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[128,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.17 = f32[1,128] parameter(0)
+  Arg_0.15 = f32[128,128] parameter(1)
+  Arg_0.2 = f32[1,128] parameter(2)
+  Arg_0.0 = f32[128,128] parameter(3)
+  Arg_0.20 = f32[1,128] parameter(4)
+  broadcast.18 = f32[128,128] broadcast(Arg_0.17), dimensions={0,1}
+  convert.16 = f32[128,128] convert(Arg_0.15)
+  Arg_0.5 = f32[1,128] parameter(5)
+  broadcast.3 = f32[128,128] broadcast(Arg_0.2), dimensions={0,1}
+  convert.1 = f32[128,128] convert(Arg_0.0)
+  Arg_0.23 = f32[1,128] parameter(6)
+  broadcast.21 = f32[128,128] broadcast(Arg_0.20), dimensions={0,1}
+  subtract.19 = f32[128,128] subtract(convert.16, broadcast.18)
+  Arg_0.8 = f32[1,128] parameter(7)
+  broadcast.6 = f32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  subtract.4 = f32[128,128] subtract(convert.1, broadcast.3)
+  Arg_0.26 = f32[1,128] parameter(8)
+  broadcast.24 = f32[128,128] broadcast(Arg_0.23), dimensions={0,1}
+  multiply.22 = f32[128,128] multiply(subtract.19, broadcast.21)
+  Arg_0.11 = f32[1,128] parameter(9)
+  broadcast.9 = f32[128,128] broadcast(Arg_0.8), dimensions={0,1}
+  multiply.7 = f32[128,128] multiply(subtract.4, broadcast.6)
+  broadcast.27 = f32[128,128] broadcast(Arg_0.26), dimensions={0,1}
+  multiply.25 = f32[128,128] multiply(multiply.22, broadcast.24)
+  broadcast.12 = f32[128,128] broadcast(Arg_0.11), dimensions={0,1}
+  multiply.10 = f32[128,128] multiply(multiply.7, broadcast.9)
+  add.28 = f32[128,128] add(multiply.25, broadcast.27)
+  add.13 = f32[128,128] add(multiply.10, broadcast.12)
+  constant.31 = f32[1,128] constant(4)
+  convert.29 = f32[128,128] convert(add.28)
+  convert.14 = f32[128,128] convert(add.13)
+  broadcast.32 = f32[128,128] broadcast(constant.31), dimensions={0,1}
+  add.30 = f32[128,128] add(convert.14, convert.29)
+  ROOT maximum.33 = f32[128,128] maximum(add.30, broadcast.32)
+}

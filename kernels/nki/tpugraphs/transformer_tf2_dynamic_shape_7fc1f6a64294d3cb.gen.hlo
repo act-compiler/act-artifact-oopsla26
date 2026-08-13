@@ -1,0 +1,9 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[128,128],f32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  constant.3 = s32[] constant(0)
+  constant.2 = s32[] constant(0)
+  Arg_0.1 = f32[128,128] parameter(0)
+  Arg_0.0 = f32[128,128] parameter(1)
+  ROOT dynamic-update-slice.4 = f32[128,128] dynamic-update-slice(Arg_0.0, Arg_0.1, constant.2, constant.3)
+}

@@ -1,0 +1,54 @@
+HloModule xla_computation_unknown, entry_computation_layout={(u32[1,128],pred[1,128],f32[128,128],f32[1,128])->f32[128]}
+
+reduce_add_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.5 = u32[1,128] parameter(0)
+  iota.7 = u32[128,128] iota(), iota_dimension=0
+  broadcast.6 = u32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  Arg_0.3 = pred[1,128] parameter(1)
+  Arg_0.16 = f32[128,128] parameter(2)
+  constant.12 = f32[1,128] constant(4)
+  constant.10 = f32[1,128] constant(4)
+  compare.8 = pred[128,128] compare(broadcast.6, iota.7), direction=LT
+  broadcast.4 = pred[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  convert.17 = f32[128,128] convert(Arg_0.16)
+  broadcast.13 = f32[128,128] broadcast(constant.12), dimensions={0,1}
+  broadcast.11 = f32[128,128] broadcast(constant.10), dimensions={0,1}
+  and.9 = pred[128,128] and(broadcast.4, compare.8)
+  negate.29 = f32[128,128] negate(convert.17)
+  compare.25 = pred[128,128] compare(broadcast.13, convert.17), direction=LT
+  logistic.18 = f32[128,128] logistic(convert.17)
+  select.14 = f32[128,128] select(and.9, broadcast.11, broadcast.13)
+  select.30 = f32[128,128] select(compare.25, convert.17, negate.29)
+  subtract.19 = f32[128,128] subtract(broadcast.11, logistic.18)
+  compare.15 = pred[128,128] compare(broadcast.11, select.14), direction=LT
+  exponential.31 = f32[128,128] exponential(select.30)
+  multiply.27 = f32[128,128] multiply(select.14, convert.17)
+  select.26 = f32[128,128] select(compare.25, broadcast.13, convert.17)
+  constant.22 = f32[1,128] constant(4)
+  select.20 = f32[128,128] select(compare.15, logistic.18, subtract.19)
+  log-plus-one.32 = f32[128,128] log-plus-one(exponential.31)
+  subtract.28 = f32[128,128] subtract(select.26, multiply.27)
+  broadcast.23 = f32[128,128] broadcast(constant.22), dimensions={0,1}
+  subtract.21 = f32[128,128] subtract(broadcast.11, select.20)
+  constant.38 = f32[1,128] constant(4)
+  add.33 = f32[128,128] add(subtract.28, log-plus-one.32)
+  power.24 = f32[128,128] power(subtract.21, broadcast.23)
+  constant.35 = f32[1,128] constant(4)
+  broadcast.39 = f32[128,128] broadcast(constant.38), dimensions={0,1}
+  multiply.34 = f32[128,128] multiply(power.24, add.33)
+  broadcast.36 = f32[128,128] broadcast(constant.35), dimensions={0,1}
+  Arg_0.42 = f32[1,128] parameter(3)
+  multiply.40 = f32[128,128] multiply(multiply.34, broadcast.39)
+  multiply.37 = f32[128,128] multiply(multiply.34, broadcast.36)
+  broadcast.43 = f32[128,128] broadcast(Arg_0.42), dimensions={0,1}
+  select.41 = f32[128,128] select(compare.15, multiply.37, multiply.40)
+  multiply.44 = f32[128,128] multiply(select.41, broadcast.43)
+  reduce_init_45 = f32[] constant(0)
+  ROOT reduce.45 = f32[128] reduce(multiply.44, reduce_init_45), dimensions={1}, to_apply=reduce_add_f32
+}

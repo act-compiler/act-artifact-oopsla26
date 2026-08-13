@@ -1,0 +1,1056 @@
+kernel,family,neuronx_cc,act,speedup
+alexnet_train_batch_32_-3545610a073feea6,Other Vision Models,0,1,NA
+alexnet_train_batch_32_47d47dec2b3855a0,Other Vision Models,0,1,NA
+alexnet_train_batch_32_579e7b2c540f0929,Other Vision Models,0,1,NA
+bert_classifier.2x2.fp32.performance_-43ee0987c5036b88,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32.performance_-48f1f0af8cb866bd,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32.performance_-774bae806f4a9b48,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32.performance_6b91a3ff42eab412,BERT Variants,0,1,NA
+bert_classifier.2x2.fp32.performance_718b69329ad158c6,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32.performance_736410ae70a4ddca,BERT Variants,0,1,NA
+bert_classifier.2x2.fp32.performance_a6a08f362c38143,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_-210841420f810223,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_-35ce20d94e580747,BERT Variants,0,1,NA
+bert_classifier.2x2.fp32_-58657058c38ae928,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_-670362dabbd6b6cc,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_-7273ed4dcda618bf,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_157d4cc57160dd36,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_37e5ea3ef96d968d,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_3f10cf2debab64ba,BERT Variants,1,1,1.0
+bert_classifier.2x2.fp32_5cbe9f7e650ef48e,BERT Variants,0,1,NA
+bert_pretraining.2x2.fp16_-1972c148bcabec74,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-1c6db741e059e66c,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-52ecb13f91bbfee5,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-67d64e42f8a6e510,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-760506af4da30059,BERT Variants,1,1,1.0
+bert_pretraining.2x2.fp16_-7965883313d1a195,BERT Variants,0,1,NA
+bert_pretraining.2x2.fp16_3d8d72ac9e041965,BERT Variants,0,1,NA
+bert_pretraining.4x4.fp16_-1972c148bcabec74,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-1c6db741e059e66c,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-52ecb13f91bbfee5,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-67d64e42f8a6e510,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-760506af4da30059,BERT Variants,1,1,1.0
+bert_pretraining.4x4.fp16_-7965883313d1a195,BERT Variants,0,1,NA
+bert_pretraining.4x4.fp16_3d8d72ac9e041965,BERT Variants,0,1,NA
+bert_pretraining.8x16.fp16_-1972c148bcabec74,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-1c6db741e059e66c,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-52ecb13f91bbfee5,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-67d64e42f8a6e510,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-760506af4da30059,BERT Variants,1,1,1.0
+bert_pretraining.8x16.fp16_-7965883313d1a195,BERT Variants,0,1,NA
+bert_pretraining.8x16.fp16_3d8d72ac9e041965,BERT Variants,0,1,NA
+bert_pretraining.8x8.fp32.performance_-1972c148bcabec74,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_-1fafb2b99650913,BERT Variants,0,1,NA
+bert_pretraining.8x8.fp32.performance_-37e944c81489413c,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_-43ee0987c5036b88,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_-517d99c3242c074c,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_29da0b1da765f664,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_317378e13c1e16c7,BERT Variants,0,1,NA
+bert_pretraining.8x8.fp32.performance_425a1ee06bc05248,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_519925e8050989a0,BERT Variants,1,1,1.0
+bert_pretraining.8x8.fp32.performance_675b27755cb7aa43,BERT Variants,0,1,NA
+bert_pretraining.8x8.fp32.performance_6a78964961a92e4e,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_-121a46bc7c2bbbb7,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_-1d4af7d38fb4902d,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_-1e604b845afe164c,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_-4c9e1159ae0fd1fa,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_-58657058c38ae928,BERT Variants,1,1,1.0
+bert_squad.2x2.fp32_5745a8520ef4c67e,BERT Variants,0,1,NA
+bert_squad.2x2.fp32_6bf98ccd807bb21c,BERT Variants,0,1,NA
+bert_squad.2x2.fp32_7d2e2cb197bf1ff9,BERT Variants,0,1,NA
+bert_squad.2x2.fp32_c7d50e1a378b43d,BERT Variants,1,1,1.0
+brax_es_-37868e1e0d96b7f,Other ML Workloads,0,1,NA
+brax_es_-3a342b8ab0ab752a,Other ML Workloads,1,1,1.0
+brax_es_-57921f063f8395fb,Other ML Workloads,0,1,NA
+brax_es_-5f43b2d1509bd574,Other ML Workloads,0,1,NA
+brax_es_-7e4066cb4d3b95a8,Other ML Workloads,0,1,NA
+brax_es_-f108f2833fb7235,Other ML Workloads,1,1,1.0
+brax_es_106e492b457471cf,Other ML Workloads,0,1,NA
+brax_es_3fb57bbd2392df16,Other ML Workloads,0,1,NA
+brax_es_41ad8f129aacd367,Other ML Workloads,0,1,NA
+brax_es_6a3323508bc7770a,Other ML Workloads,1,1,1.0
+brax_es_7345df0911c4a088,Other ML Workloads,0,1,NA
+efficientnet_b7_eval_batch_1_-24331afda3ebe305,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-27d068a771259791,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-30d5c7b99e49ea43,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-3394aca572c8ee7c,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-351d94fad9bff3bd,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-3936e34d902be347,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-42558a43ec6f1b37,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-44b99cd00d752b41,Other Vision Models,0,1,NA
+efficientnet_b7_eval_batch_1_-4746747bb42bb9ee,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-476eb14a86722116,Other Vision Models,0,1,NA
+efficientnet_b7_eval_batch_1_-5164265635696805,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-51c4c329293f6327,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-622c3c223015924d,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-7f1818c2a8d94309,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-874d182b63e6cb6,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_-f38bff09eb2e63d,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_1356cb992b44a705,Other Vision Models,0,1,NA
+efficientnet_b7_eval_batch_1_165c64d12eb58aa,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_1a9e7dcddc2ed6b6,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_1aa66a24df3e63c0,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_1c0bc7d782362569,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_20f3de02f85ac91e,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_3399b1e47f2c2335,Other Vision Models,0,1,NA
+efficientnet_b7_eval_batch_1_3443a869e341e051,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_4ca8b0743311418f,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_4ea8a2573719514b,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_592a405bfe8c575f,Other Vision Models,1,1,1.0
+efficientnet_b7_eval_batch_1_68894b0024199112,Other Vision Models,0,1,NA
+efficientnet_b7_eval_batch_1_6ea64c1ee7a19f8f,Other Vision Models,1,1,1.0
+inception_v2_batch_128_train_-181bfb1908589ce2,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-26e863a892740855,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-44299ee39612593,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-47f1d649b6c696b,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-4a73fad5f6ac94af,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-4cd5c53941029c9d,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-520a218a1d76f99c,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-534e8c347ee73390,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-53a195e602918bbe,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-54beb4e1c34f3cf8,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-55983667e4d84dfb,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-5f339490f4a1f2a,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-6248f4fff144ec3,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-62caf1724e9e079a,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-6486db85efca84dc,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-6644dd9ab518b2c6,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-6658603d6a658968,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-72ef9fbfce6d3108,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-7440ad2adeb5ad31,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-7edcbe1e44e26130,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_-a5a747108b8cb40,Inception Variants,0,1,NA
+inception_v2_batch_128_train_-cada116c13dcf2d,Inception Variants,0,1,NA
+inception_v2_batch_128_train_10c8989d3ac4f305,Inception Variants,0,1,NA
+inception_v2_batch_128_train_13ff345550ed9b5f,Inception Variants,0,1,NA
+inception_v2_batch_128_train_1ea4070774c974c0,Inception Variants,0,1,NA
+inception_v2_batch_128_train_1f3bd1dba9bbdeb0,Inception Variants,0,1,NA
+inception_v2_batch_128_train_1f67e9f1920ba575,Inception Variants,0,1,NA
+inception_v2_batch_128_train_1fc80e1c9a98ee59,Inception Variants,0,1,NA
+inception_v2_batch_128_train_22d8d6d134d0e3c2,Inception Variants,0,1,NA
+inception_v2_batch_128_train_2461efd9be407f4a,Inception Variants,0,1,NA
+inception_v2_batch_128_train_25eae582fe4a16b6,Inception Variants,0,1,NA
+inception_v2_batch_128_train_28f937c8bed418fe,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_30f9e08764f438a2,Inception Variants,0,1,NA
+inception_v2_batch_128_train_36ad8a29ff2ad20b,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_40e807630c772b44,Inception Variants,0,1,NA
+inception_v2_batch_128_train_573552980286f0c9,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_5adc1fe8cca83f75,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_5f98906cca6d8ee4,Inception Variants,0,1,NA
+inception_v2_batch_128_train_6f8e8fde1f7cb358,Inception Variants,0,1,NA
+inception_v2_batch_128_train_72a15d2b523e653d,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_7dd7e6900d2e4700,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_a7aa4e663184cd0,Inception Variants,1,1,1.0
+inception_v2_batch_128_train_bef68b90104e13c,Inception Variants,0,1,NA
+inception_v2_batch_128_train_e2f3ee7b2c4752,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-12aa06a3725ad1d5,Inception Variants,0,1,NA
+inception_v2_batch_8_train_-175a5abed4c857d9,Inception Variants,0,1,NA
+inception_v2_batch_8_train_-28831eee4ef893f1,Inception Variants,0,1,NA
+inception_v2_batch_8_train_-47f1d649b6c696b,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-520a218a1d76f99c,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-53a195e602918bbe,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-55983667e4d84dfb,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-5f339490f4a1f2a,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-72ef9fbfce6d3108,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-7edcbe1e44e26130,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_-f61f537a74bc3b7,Inception Variants,0,1,NA
+inception_v2_batch_8_train_28f937c8bed418fe,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_36ad8a29ff2ad20b,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_3b577e6b4bb887b,Inception Variants,0,1,NA
+inception_v2_batch_8_train_49e164dd1499e5be,Inception Variants,0,1,NA
+inception_v2_batch_8_train_573552980286f0c9,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_5adc1fe8cca83f75,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_6b8ca0c916f5fca7,Inception Variants,0,1,NA
+inception_v2_batch_8_train_72a15d2b523e653d,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_7dd7e6900d2e4700,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_a7aa4e663184cd0,Inception Variants,1,1,1.0
+inception_v2_batch_8_train_e2f3ee7b2c4752,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-1755c3a865c70d8f,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-1b749fc68a85c61,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-1f54133572dcffea,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-211420ad957d841,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-24d5e54b671faad9,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-2778c585ba4ebe8d,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-2dfac69200b5c10b,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-32622e96a3aada0b,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-349e417a5109d3b1,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-381fee1234761f04,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-3e90f58db87bc2bc,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-43a198e28181f1aa,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-4415e523f41dd990,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-44c7e2995e19acf0,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-4b036b903dde5811,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-4b7f74d60c32d30f,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-520a218a1d76f99c,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-5406cbd274546cca,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-560657b1a7cf0202,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-6cc24284c3943008,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-744232cf7b723125,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-775c0ba561175fe7,Inception Variants,0,1,NA
+inception_v3_batch_128_train_-784667276e17f855,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-78b6175934510050,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_-7b4776d4c286d566,Inception Variants,0,1,NA
+inception_v3_batch_128_train_10221d71a28841c,Inception Variants,0,1,NA
+inception_v3_batch_128_train_12cd60e09978a9ed,Inception Variants,0,1,NA
+inception_v3_batch_128_train_1922dba2b0b321ab,Inception Variants,0,1,NA
+inception_v3_batch_128_train_1cc225fea8f13dc0,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_281effce6156be2b,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_2922adcf6eafa0d2,Inception Variants,0,1,NA
+inception_v3_batch_128_train_2d49034542288fff,Inception Variants,0,1,NA
+inception_v3_batch_128_train_2db34bd64fd6140b,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_2ed68dd0f70c6db8,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_30f32ae432703bef,Inception Variants,0,1,NA
+inception_v3_batch_128_train_346e5922bd71d655,Inception Variants,0,1,NA
+inception_v3_batch_128_train_34ad6c80cdca41ad,Inception Variants,0,1,NA
+inception_v3_batch_128_train_3763dbfe38fb067b,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_37fddf5f2c7d9932,Inception Variants,0,1,NA
+inception_v3_batch_128_train_3b49caa56d77ff55,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_3b6f107f8e961b55,Inception Variants,0,1,NA
+inception_v3_batch_128_train_3df5108b33bc0504,Inception Variants,0,1,NA
+inception_v3_batch_128_train_40d8ecf69700b527,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_426e203f19335d17,Inception Variants,0,1,NA
+inception_v3_batch_128_train_4f3924c89690d910,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_4f980a4d996262d6,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_5608c687d9b82722,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_5b4879fecf314171,Inception Variants,0,1,NA
+inception_v3_batch_128_train_5bd7c368e93284ea,Inception Variants,0,1,NA
+inception_v3_batch_128_train_5be1ec6cbfebef60,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_5c78626e0928cd27,Inception Variants,0,1,NA
+inception_v3_batch_128_train_5f250f7a69125596,Inception Variants,0,1,NA
+inception_v3_batch_128_train_68c07f4deb966dd7,Inception Variants,0,1,NA
+inception_v3_batch_128_train_6bdbc8fe7061b80e,Inception Variants,0,1,NA
+inception_v3_batch_128_train_708a3f62219d2c5f,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_723c1573f4ba0a3c,Inception Variants,0,1,NA
+inception_v3_batch_128_train_72a15d2b523e653d,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_75c767bec83db885,Inception Variants,0,1,NA
+inception_v3_batch_128_train_75f898817023184d,Inception Variants,0,1,NA
+inception_v3_batch_128_train_76efb3bc58b9a88f,Inception Variants,0,1,NA
+inception_v3_batch_128_train_7c1d1cdcde30d95a,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_7cef1ab1c9ac3077,Inception Variants,1,1,1.0
+inception_v3_batch_128_train_7e6f7bf664aab8e4,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-1755c3a865c70d8f,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-298ebc5188d112ce,Inception Variants,0,1,NA
+inception_v3_batch_8_train_-349e417a5109d3b1,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-381fee1234761f04,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-3d4789ee4a8c8c42,Inception Variants,0,1,NA
+inception_v3_batch_8_train_-3e90f58db87bc2bc,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-44c7e2995e19acf0,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-4b036b903dde5811,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-520a218a1d76f99c,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-7071c3fc014b232c,Inception Variants,0,1,NA
+inception_v3_batch_8_train_-775c0ba561175fe7,Inception Variants,0,1,NA
+inception_v3_batch_8_train_-784667276e17f855,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_-78b6175934510050,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_19ed8eea9aca64dd,Inception Variants,0,1,NA
+inception_v3_batch_8_train_1cc225fea8f13dc0,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_281effce6156be2b,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_2d02cc3f7a95b5c6,Inception Variants,0,1,NA
+inception_v3_batch_8_train_2db34bd64fd6140b,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_2ed68dd0f70c6db8,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_3763dbfe38fb067b,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_3b49caa56d77ff55,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_40d8ecf69700b527,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_4f3924c89690d910,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_4f980a4d996262d6,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_531dc3a55af2d4e9,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_5608c687d9b82722,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_5be1ec6cbfebef60,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_708a3f62219d2c5f,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_72a15d2b523e653d,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_7364537becdd0dc4,Inception Variants,0,1,NA
+inception_v3_batch_8_train_7c1d1cdcde30d95a,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_7cef1ab1c9ac3077,Inception Variants,1,1,1.0
+inception_v3_batch_8_train_7e6f7bf664aab8e4,Inception Variants,1,1,1.0
+inference_mlperf_resnet_batch_16_-1e330b4b389b1e92,ResNet Variants,0,1,NA
+inference_mlperf_resnet_batch_16_6194eff5f00443da,ResNet Variants,0,1,NA
+inference_mlperf_ssd_1200_batch_128_-21468307adb6094d,Object Detection,1,1,1.0
+inference_mlperf_ssd_1200_batch_128_2d003c9e601b9570,Object Detection,1,1,1.0
+inference_mlperf_ssd_1200_batch_1_-1535f983cc5a50c0,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-5a721351ef6fd0b4,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-613c4a3b4b8cca14,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-63cb30dc17c772d0,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-6a918561a90c7ee7,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-6c69607d248343a7,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_-9b301ddf887e73c,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_15cc58b6c3b26d73,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_47d6bb1616594006,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_5f4e2292ae24ffd7,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_668f46954843aa78,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_1_6a1fa4dd07b8f24f,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_-1622f08634014594,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_-38ad7df18eb68f47,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_-408584992667d16a,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_-542bb9f62af0a3c3,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_-d1217435dd7a9bf,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_460956e760db3c89,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_49ebb44486d6bdfd,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_55ce74727dd903fc,Object Detection,0,1,NA
+inference_mlperf_ssd_1200_batch_2_7ab94d5c2fd196e6,Object Detection,1,1,1.0
+magenta_-268865520ab49c15,Other ML Workloads,0,1,NA
+magenta_899f390285e47b,Other ML Workloads,0,1,NA
+magenta_dynamic_-35cfefd9be2d850e,Other ML Workloads,0,1,NA
+magenta_dynamic_-44523d6e772acede,Other ML Workloads,0,1,NA
+magenta_dynamic_-4dfe2358a6a12ef0,Other ML Workloads,0,1,NA
+magenta_dynamic_537d3249c577b6ed,Other ML Workloads,0,1,NA
+magenta_dynamic_7c9492c33fc18ce9,Other ML Workloads,0,1,NA
+mask_rcnn_batch_16_bf16_img1024_-43b48033c6a4563a,Object Detection,0,1,NA
+mask_rcnn_batch_16_bf16_img1024_2dc8f8aba3847803,Object Detection,1,1,1.0
+mask_rcnn_batch_16_bf16_img1024_348eb700361e5c4d,Object Detection,0,1,NA
+mask_rcnn_batch_16_bf16_img1024_34faf4b52e4d143f,Object Detection,0,1,NA
+mask_rcnn_batch_16_bf16_img1024_3ea9b44a512eb51e,Object Detection,1,1,1.0
+mask_rcnn_batch_16_bf16_img1024_62f2e4298eb51f5f,Object Detection,0,1,NA
+mask_rcnn_batch_4_bf16_img1408_-243387396c2ee579,Object Detection,0,1,NA
+mask_rcnn_batch_4_bf16_img1408_-2cf91eaf7bf0e2e0,Object Detection,1,1,1.0
+mask_rcnn_batch_4_bf16_img1408_-5f25cafcd1e46af5,Object Detection,1,1,1.0
+mask_rcnn_batch_4_bf16_img1408_6f076fabe640dad,Object Detection,0,1,NA
+mlperf_bert_batch_24_2x2_-1493d709cc9fc17f,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_-1975dbd98f2e180d,BERT Variants,0,1,NA
+mlperf_bert_batch_24_2x2_-3b159a3996ec3208,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_-45f5fb1a0134c370,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_-4608729c7de20618,BERT Variants,0,1,NA
+mlperf_bert_batch_24_2x2_-49eee36bedc76304,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_-50892adcd89bfb4a,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_-5358ad2538821eb7,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_1fce505af3c7b580,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_2fdfdd8fd3b8fe53,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_462125cc75873609,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_4a19951e720e3ef,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_5bef0a7866018b3a,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_67459d89ba2ac2d6,BERT Variants,1,1,1.0
+mlperf_bert_batch_24_2x2_70d7b0d0e58e1b17,BERT Variants,1,1,1.0
+mlperf_maskrcnn_1_shard_batch_4_1e95652e84cd2560,Object Detection,1,1,1.0
+mlperf_maskrcnn_1_shard_batch_4_787d8ff5139e8de3,Object Detection,1,1,1.0
+mlperf_maskrcnn_batch_2_-2cf91eaf7bf0e2e0,Object Detection,1,1,1.0
+mlperf_maskrcnn_batch_2_-5f25cafcd1e46af5,Object Detection,1,1,1.0
+mlperf_maskrcnn_batch_4_1e95652e84cd2560,Object Detection,1,1,1.0
+mlperf_maskrcnn_batch_4_787d8ff5139e8de3,Object Detection,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-1374ee8289af728f,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-17f5b21d3bf485,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-1b6f070c978d82c5,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-1f66331107979aef,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-28bf837a24e634f3,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-2932d52acceba2f7,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-3994135c81ff0b85,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-4302a9a2204e59e5,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-4476eb45711487be,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-4900aa6759136469,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-4ce6e49e6ec3ae4a,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-52a97669333afeab,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-532ed367570e5695,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-59d184bd2ff82de2,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-5bd4726306d45dc9,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-7438235a07c891d3,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-7b7863d4a7686554,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_-c3d3b15d7963aa0,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_137f88afde861b38,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_25e81c63f9f611c2,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_27c308b787a30e07,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_305f56945564bc3b,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_32f8339cfd0ef35a,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_337c114b1a172a78,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_362793d3b984854,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_42300778515bbf08,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_47fa67ae30e8a55b,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_4a77e25058ba8a1c,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_5480578482e01a9b,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_5839facf999285cb,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_59161b5ce1f2f558,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_648b1f9e618f2076,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_652262677660449f,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_6d99f457f07fe4b4,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_6f0f218278633f1,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_726dbd8fceccc9e1,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_75a3adb06d6c72a1,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_7b513462b8e7ea9e,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_8bc1344640b7957,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_64_eecac7a6d2a5371,Transformer Variants,1,1,1.0
+mlperf_nmt_1_shard_batch_8_25e81c63f9f611c2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-1374ee8289af728f,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-17f5b21d3bf485,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-1b6f070c978d82c5,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-1f66331107979aef,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-28bf837a24e634f3,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-292075e3c9edee3a,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-2932d52acceba2f7,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-3994135c81ff0b85,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-4302a9a2204e59e5,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-4476eb45711487be,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-4900aa6759136469,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-4ce6e49e6ec3ae4a,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-52a97669333afeab,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-532ed367570e5695,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-59d184bd2ff82de2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-5bd4726306d45dc9,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-7438235a07c891d3,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-7b7863d4a7686554,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_-c3d3b15d7963aa0,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_137f88afde861b38,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_25e81c63f9f611c2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_27c308b787a30e07,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_305f56945564bc3b,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_32f8339cfd0ef35a,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_337c114b1a172a78,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_362793d3b984854,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_3ffe263caa700878,Transformer Variants,0,1,NA
+mlperf_nmt_batch_64_42300778515bbf08,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_47fa67ae30e8a55b,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_4a77e25058ba8a1c,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_5480578482e01a9b,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_5839facf999285cb,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_59161b5ce1f2f558,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_648b1f9e618f2076,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_652262677660449f,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_6d99f457f07fe4b4,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_6f0f218278633f1,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_726dbd8fceccc9e1,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_75a3adb06d6c72a1,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_7b513462b8e7ea9e,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_7ba450f5cc95c0c2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_81bd5f5997257b9,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_8bc1344640b7957,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_64_eecac7a6d2a5371,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_8_-292075e3c9edee3a,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_8_25e81c63f9f611c2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_8_3ffe263caa700878,Transformer Variants,0,1,NA
+mlperf_nmt_batch_8_7ba450f5cc95c0c2,Transformer Variants,1,1,1.0
+mlperf_nmt_batch_8_81bd5f5997257b9,Transformer Variants,1,1,1.0
+mlperf_resnet_-21868f7abef514b1,ResNet Variants,1,1,1.0
+mlperf_resnet_-234d44eb44ef1ea9,ResNet Variants,1,1,1.0
+mlperf_resnet_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+mlperf_resnet_-2be546a55554ff4,ResNet Variants,1,1,1.0
+mlperf_resnet_-39bc7c61b7f349e4,ResNet Variants,1,1,1.0
+mlperf_resnet_-4252694f7abb41e0,ResNet Variants,1,1,1.0
+mlperf_resnet_-570cb25b1639d25,ResNet Variants,1,1,1.0
+mlperf_resnet_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+mlperf_resnet_-6cec92687a707908,ResNet Variants,0,1,NA
+mlperf_resnet_-789e842bd5279479,ResNet Variants,1,1,1.0
+mlperf_resnet_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+mlperf_resnet_-ccbe1cf11bb9c44,ResNet Variants,1,1,1.0
+mlperf_resnet_20cd20e6265e20f0,ResNet Variants,1,1,1.0
+mlperf_resnet_21786a2685d91d45,ResNet Variants,0,1,NA
+mlperf_resnet_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+mlperf_resnet_40993f093234d470,ResNet Variants,1,1,1.0
+mlperf_resnet_6ddf8ef2a656a4de,ResNet Variants,1,1,1.0
+mlperf_resnet_7988b9a5e7333fd9,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-21868f7abef514b1,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-234d44eb44ef1ea9,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-2be546a55554ff4,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-39bc7c61b7f349e4,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-4252694f7abb41e0,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-6cec92687a707908,ResNet Variants,0,1,NA
+mlperf_resnet_batch_128_1_shard_-789e842bd5279479,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-7d7ef3bc7ca3d784,ResNet Variants,0,1,NA
+mlperf_resnet_batch_128_1_shard_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_-ccbe1cf11bb9c44,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_40993f093234d470,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_6ddf8ef2a656a4de,ResNet Variants,1,1,1.0
+mlperf_resnet_batch_128_1_shard_7988b9a5e7333fd9,ResNet Variants,1,1,1.0
+mlperf_ssd_1_shard_batch_8_fast_epoch_-12e7dacd88b9a8b4,Object Detection,1,1,1.0
+mlperf_ssd_1_shard_batch_8_fast_epoch_-16722d2f8228244c,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-16cd27885e7cd94f,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-278411bf52eb9283,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-3d3f341743116800,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-3ea7ebbf8da1f803,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-3fa5eb94a15e0f05,Object Detection,1,1,1.0
+mlperf_ssd_1_shard_batch_8_fast_epoch_-459eb5f345ed95fe,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-4f2331a420eed4d7,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-65bac555851f3304,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-712bed0061f408,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-74f3acf4377b5958,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-7e4fde76493a729c,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_-fe16af822f239d3,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_1284d5e2c5189a5c,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_1639879f0bad060f,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_1dfba31dd499d317,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_20638591fbf9101f,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_28485024463eb2c4,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_558adcdd3ee98c50,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_5f2afa01ed27363d,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_633ce02c64fc6665,Object Detection,0,1,NA
+mlperf_ssd_1_shard_batch_8_fast_epoch_6cfa8dc1e57e25ef,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-11ec9dd4508d635d,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-13687086f2602f86,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-14e8520ce8ec7a6f,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-220be0fa9240eea4,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-2ab37ae3510011e9,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-306bc16cc6361cfd,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-4de86115f1dd3ccb,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-4df5b89e726c5a00,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-65bac555851f3304,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-682879d37f377a0f,Object Detection,1,1,1.0
+mlperf_ssd_2_shard_batch_8_fast_epoch_-699fd4ccdb671044,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-7e4fde76493a729c,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_-b8f7386cddfe9d9,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_13c88013571aad0b,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_14422dde8928dce7,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_1d468e29092a411e,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_1f88c3cac7fb05e5,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_20638591fbf9101f,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_406645b510c2c213,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_4256a76ec3d4a404,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_44e06559b41eb386,Object Detection,1,1,1.0
+mlperf_ssd_2_shard_batch_8_fast_epoch_5d7c9793c200d9fe,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_6ede48a7369d9394,Object Detection,0,1,NA
+mlperf_ssd_2_shard_batch_8_fast_epoch_7a300b9040189f84,Object Detection,0,1,NA
+mlperf_transformer_-1bafd4b428a1c77c,Transformer Variants,1,1,1.0
+mlperf_transformer_-1c94b472f92fba53,Transformer Variants,0,1,NA
+mlperf_transformer_-2541d15111a037,Transformer Variants,0,1,NA
+mlperf_transformer_-31510075bc753060,Transformer Variants,1,1,1.0
+mlperf_transformer_-3ea2ea05f2344c5,Transformer Variants,1,1,1.0
+mlperf_transformer_-69ce1e454c793729,Transformer Variants,1,1,1.0
+mlperf_transformer_233d73746dc03d40,Transformer Variants,0,1,NA
+mlperf_transformer_2350864640e4904f,Transformer Variants,1,1,1.0
+mlperf_transformer_240bfba5a9716fe1,Transformer Variants,1,1,1.0
+mlperf_transformer_250b98e877624a7c,Transformer Variants,1,1,1.0
+mlperf_transformer_32d2f30e4b74cae2,Transformer Variants,1,1,1.0
+mlperf_transformer_3f5e3bfc00a81070,Transformer Variants,1,1,1.0
+mlperf_transformer_3ffe263caa700878,Transformer Variants,0,1,NA
+mlperf_transformer_41f56366f7be3e3a,Transformer Variants,0,1,NA
+mlperf_transformer_57278a447d2b43ac,Transformer Variants,1,1,1.0
+mlperf_transformer_6594386be47b4a8b,Transformer Variants,1,1,1.0
+mlperf_transformer_6a3b00523af85ee7,Transformer Variants,0,1,NA
+mlperf_transformer_7abd80d88097da09,Transformer Variants,1,1,1.0
+mnasnet_a1_batch_128_-2c00b4aa48eb6515,Other Vision Models,1,1,1.0
+mnasnet_a1_batch_128_-37bcfd44fec0b0d5,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_-4babdcf1e6c989c3,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_-6b80257cffbb1bf4,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_-926cf63932dfcae,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_3a70db59247829fd,Other Vision Models,1,1,1.0
+mnasnet_a1_batch_128_41abd30b1f7f12c2,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_4dde029f6e5fe653,Other Vision Models,1,1,1.0
+mnasnet_a1_batch_128_5b62989cfc8a827d,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_5dae44cd432aadcc,Other Vision Models,0,1,NA
+mnasnet_a1_batch_128_6300944940ec4be0,Other Vision Models,1,1,1.0
+mnasnet_a1_batch_128_b7bc3564041b4a7,Other Vision Models,0,1,NA
+mnasnet_b1_batch_128_-2c00b4aa48eb6515,Other Vision Models,1,1,1.0
+mnasnet_b1_batch_128_-3e4464eac10db2f4,Other Vision Models,1,1,1.0
+mnasnet_b1_batch_128_-6b80257cffbb1bf4,Other Vision Models,0,1,NA
+mnasnet_b1_batch_128_-6be5c52105a08c00,Other Vision Models,1,1,1.0
+mnasnet_b1_batch_128_15aacb136cf91ae5,Other Vision Models,0,1,NA
+mnasnet_b1_batch_128_4e9acea728ed6b30,Other Vision Models,1,1,1.0
+mnasnet_b1_batch_128_5b62989cfc8a827d,Other Vision Models,0,1,NA
+mnasnet_b1_batch_128_6300944940ec4be0,Other Vision Models,1,1,1.0
+ncf.2x2.fp32_-11d056f55e85426c,Other Vision Models,0,1,NA
+ncf.2x2.fp32_-4428ce3a35807f08,Other Vision Models,0,1,NA
+ncf.2x2.fp32_-6ccdce90127f89bb,Other Vision Models,0,1,NA
+ncf.2x2.fp32_-7c7f7425937f47cb,Other Vision Models,1,1,1.0
+ncf.2x2.fp32_-b852fd65914a0bd,Other Vision Models,0,1,NA
+ncf.2x2.fp32_-daba6e7725a05f8,Other Vision Models,0,1,NA
+ncf.2x2.fp32_1386a6d0f4615ef,Other Vision Models,0,1,NA
+openai_v0_rnn_natural_-1c279cebd6abd35c,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-1db288cfc72a0e6e,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-1de474c8b8f8c12,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-314404e767437ca,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-37eab4dad1cf4d81,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-3cc6f18feb5a9d86,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-3dbd3d65d8d0bf42,Other ML Workloads,1,1,1.0
+openai_v0_rnn_natural_-3e1d35eb125d66fd,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-4cb61c95cff35fc3,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-4f77c6f2000a8f59,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-5b2c9352da349aec,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-6bd9c5ee8bfabaec,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-7cdcbac4a69530d0,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_-87cfb43e8c883,Other ML Workloads,1,1,1.0
+openai_v0_rnn_natural_1bc6eefcdc613745,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_1d1d78418504337f,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_2140b3ad35a82527,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_21d48ebfdcce0223,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_24aa70a088afbcd7,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_286825629d122d21,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_2901d03d8bd331d1,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_2979982b1e6dbf50,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_2fad896bbb6cdd33,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_304997b17030345,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_3114736e4abf2a8b,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_364f823e2f6f23f6,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_455078714d10a3f9,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_61e6167368abca54,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_63bba1ee9c9915a9,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_698466ee8837dba9,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_6d3c257457f7754f,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_7572be55ffb2157b,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_7a156c5a0c0a1c30,Other ML Workloads,0,1,NA
+openai_v0_rnn_natural_7db764e9e3b9b3c3,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-1db288cfc72a0e6e,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-1de474c8b8f8c12,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-2ca0db3fa7271a70,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-2fcf6f70d8d87605,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-3cc6f18feb5a9d86,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-3dbd3d65d8d0bf42,Other ML Workloads,1,1,1.0
+openai_v0_rnn_optimized_-3e1d35eb125d66fd,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-42c683be992732a3,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-4f77c6f2000a8f59,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-5b2c9352da349aec,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-6bd9c5ee8bfabaec,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-6c4585bc3bcea4e8,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-712d8131e378f256,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-7cdcbac4a69530d0,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_-7e173fb898fca7a6,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_1bc6eefcdc613745,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_1d1d78418504337f,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_2140b3ad35a82527,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_21d48ebfdcce0223,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_24aa70a088afbcd7,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_286825629d122d21,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_304997b17030345,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_455078714d10a3f9,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_698466ee8837dba9,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_6a19f848a8ea437d,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_6d3c257457f7754f,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_6d403e0313f04f28,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_7572be55ffb2157b,Other ML Workloads,0,1,NA
+openai_v0_rnn_optimized_7db764e9e3b9b3c3,Other ML Workloads,0,1,NA
+resnet50.4x4.fp16_-22fa82664b280cbe,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_-2c47cf205a2135df,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_-460513c97ebfaf85,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_-4ac8aa5852d10729,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_-94949b1e43f1644,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_1979bcb18c1c083c,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_1ab43ed9a448889f,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_5a38f716ab505879,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet50.4x4.fp16_601700ce11e9fa55,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_662c9fd7e161c046,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_77c1c828b7acec09,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_7ff6389db2e8eb71,ResNet Variants,0,1,NA
+resnet50.4x4.fp16_f93fbcd2bee89d0,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_-1a2e1ada7d08e481,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_-1c133b0faa680ca8,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_bf16_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_bf16_-70f9bd1f0cab6d56,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_bf16_-ccbe1cf11bb9c44,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_bf16_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_bf16_2f793f87d3c0200d,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_2f8d21121506c5b6,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_34e7a0c5650bd75d,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_38bc5f5bf284720e,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_48306b6ee9c6d0a9,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_5125b93287b8430a,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_66b19176ce572b27,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_6bf0f7ec1986fc70,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_bf16_74639ccad8e64f0a,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_f32_-3390f343ac5c62cb,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-3587ddb09fb1ded7,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_f32_-68395b1947649af6,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-7b28733b3946029f,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-7d7ef3bc7ca3d784,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_f32_-9619257b1161147,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_-ccbe1cf11bb9c44,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_f32_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_128_f32_3ebff0545942c3c5,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_58bf91146796d091,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_6ba16307906abe8f,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_befaf307e1da8a1,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_128_f32_e976297a5b72c36,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_32_bf16_-3b1f0e87a9d5b90b,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_32_bf16_-7d00eca2b86092ba,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_32_bf16_-805b31bd69078f,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_-92bd959fa4bb7cb,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_-ccbe1cf11bb9c44,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_32_bf16_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v1_50_official_batch_32_bf16_2ce5f35f263e9029,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_32c04c0e38da15af,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_3376f36c3b7f7c19,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_36530da4b0b7eaf6,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_5d9ab4cd06842fb1,ResNet Variants,0,1,NA
+resnet_v1_50_official_batch_32_bf16_73e5061577bed9b0,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-242aa1861cfcc08a,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_101_batch_128_-2afa4937502760a0,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-326cabbf736125ec,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-37822adaff007715,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-55c9b2bae7ad948c,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_101_batch_128_-65f7a68878c3e60e,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-673cf0efd9d93d8c,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-6a06322f2ecc9438,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-7d7ef3bc7ca3d784,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_101_batch_128_-de4c3cb7f491f1d,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_101_batch_128_4538d248a3c30d2a,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_101_batch_128_6cf507ea2bfe9fdd,ResNet Variants,0,1,NA
+resnet_v2_101_batch_128_e41c3404fe55560,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-242aa1861cfcc08a,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_128_-2afa4937502760a0,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-326cabbf736125ec,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-37822adaff007715,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-55c9b2bae7ad948c,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_128_-65f7a68878c3e60e,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-673cf0efd9d93d8c,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-6a06322f2ecc9438,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-7d7ef3bc7ca3d784,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_128_-de4c3cb7f491f1d,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_128_4538d248a3c30d2a,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_128_6cf507ea2bfe9fdd,ResNet Variants,0,1,NA
+resnet_v2_152_batch_128_e41c3404fe55560,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-15787d20739b5b0e,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_64_-35196a543f11febc,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-43406397e85fceea,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-457c93b286e015b,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-48c86a34ce74650d,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_64_-6c6e056ff01e6132,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_64_-a195c296368c788,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_127c41fc373b1bd2,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_64_550cd4a899d191ce,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_152_batch_64_6aa2653e8b8123ef,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_74df707100ddea42,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_78192936f9b0c0c6,ResNet Variants,0,1,NA
+resnet_v2_152_batch_64_c977a10b08a6d51,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-13af8267145350e6,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-194fe15344264715,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-1bc4dc028365612e,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_32_-2a37e2b1ce897769,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-3bd3125ff048670b,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_32_-6dcde06ce9bbb6b,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-795d67900a37177d,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_32_108e514b698fec4e,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_2429ffb0319dec39,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_252225c933c8f7f8,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_32_3ddb7ff0b1d12729,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_48ab441de7610b4f,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_523743def6a05530,ResNet Variants,0,1,NA
+resnet_v2_200_batch_32_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_-15787d20739b5b0e,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_-35196a543f11febc,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-43406397e85fceea,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-457c93b286e015b,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-48c86a34ce74650d,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_-6c6e056ff01e6132,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_-a195c296368c788,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_127c41fc373b1bd2,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_550cd4a899d191ce,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_200_batch_64_6aa2653e8b8123ef,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_74df707100ddea42,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_78192936f9b0c0c6,ResNet Variants,0,1,NA
+resnet_v2_200_batch_64_c977a10b08a6d51,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-242aa1861cfcc08a,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_128_-2afa4937502760a0,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-326cabbf736125ec,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-37822adaff007715,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-54b125344291903e,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-55c9b2bae7ad948c,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-56670efcbaa402de,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_128_-65f7a68878c3e60e,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-673cf0efd9d93d8c,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-6a06322f2ecc9438,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-7d7ef3bc7ca3d784,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_128_-de4c3cb7f491f1d,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_128_4538d248a3c30d2a,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_128_6cf507ea2bfe9fdd,ResNet Variants,0,1,NA
+resnet_v2_50_batch_128_e41c3404fe55560,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-1971fed0ecde69f3,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-207bffe3594a1720,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-25b64e997ec22d6b,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_16_-5ebdbc12edbc3fb4,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_16_-62b0c851b6a24a49,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-6bf8d8d4bc25ceb0,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-737c2b1c80b15f54,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_-7f7a6a701b3c59c2,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_16_28de76f1a1e7e97a,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_16_3de25f57aad73d5d,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_5b53c7c67bbd54e0,ResNet Variants,1,1,1.0
+resnet_v2_50_batch_16_5e4194844131bd75,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_5fda0bd48f7ff7ec,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_6df921db28629e75,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_6f14eff75c4b8ced,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_75b5e2aef744fc83,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_776d7f0b9b55934f,ResNet Variants,0,1,NA
+resnet_v2_50_batch_16_90d9f8c69d0c12c,ResNet Variants,0,1,NA
+retinanet.2x2.fp32_-2810a8cc771d46e4,Object Detection,0,1,NA
+retinanet.2x2.fp32_-33b9a436563b1fbd,Object Detection,0,1,NA
+retinanet.2x2.fp32_-4545ec997ef148e4,Object Detection,0,1,NA
+retinanet.2x2.fp32_-498bf58ceef73319,Object Detection,1,1,1.0
+retinanet.2x2.fp32_-498da473591fc92c,Object Detection,0,1,NA
+retinanet.2x2.fp32_-4e42b56735de808a,Object Detection,0,1,NA
+retinanet.2x2.fp32_-649fc4b2623178f0,Object Detection,0,1,NA
+retinanet.2x2.fp32_-75cbfa9e9c4cb97c,Object Detection,0,1,NA
+retinanet.2x2.fp32_15c8ed14770f4c5e,Object Detection,0,1,NA
+retinanet.2x2.fp32_20357ec1357a420c,Object Detection,0,1,NA
+retinanet.2x2.fp32_31749029e5c524f,Object Detection,1,1,1.0
+retinanet.2x2.fp32_5045ab5a5565be70,Object Detection,0,1,NA
+retinanet.2x2.fp32_573ad3408f2497b0,Object Detection,0,1,NA
+retinanet.2x2.fp32_6c60e1d4fa01b98b,Object Detection,0,1,NA
+retinanet.2x2.fp32_7606fbd5a7cee94b,Object Detection,0,1,NA
+retinanet.2x2.fp32_789f25d9d863c57e,Object Detection,1,1,1.0
+retinanet.2x2.fp32_7acd36f9eb71f842,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-10b54cb8cda052d,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-2fc8cdc8a905d158,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-2fe068f658562482,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-4545ec997ef148e4,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-498da473591fc92c,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-649fc4b2623178f0,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-6e03a3cd57ac23a2,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_-711bc429d6204a3c,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_15c8ed14770f4c5e,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_4b8798cfce3667a8,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_573ad3408f2497b0,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_67c45e1fd324e034,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_6c60e1d4fa01b98b,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_7606fbd5a7cee94b,Object Detection,0,1,NA
+retinanet.4x4.bf16.performance_770fee543b39523e,Object Detection,1,1,1.0
+retinanet.4x4.fp32_-1b1c5156536a3914,Object Detection,0,1,NA
+retinanet.4x4.fp32_-25c355fe15539ded,Object Detection,0,1,NA
+retinanet.4x4.fp32_-2810a8cc771d46e4,Object Detection,0,1,NA
+retinanet.4x4.fp32_-33b9a436563b1fbd,Object Detection,0,1,NA
+retinanet.4x4.fp32_-35d89f8b1485ef4d,Object Detection,0,1,NA
+retinanet.4x4.fp32_-36436bb12f4166,Object Detection,0,1,NA
+retinanet.4x4.fp32_-4545ec997ef148e4,Object Detection,0,1,NA
+retinanet.4x4.fp32_-498bf58ceef73319,Object Detection,1,1,1.0
+retinanet.4x4.fp32_-498da473591fc92c,Object Detection,0,1,NA
+retinanet.4x4.fp32_-4e42b56735de808a,Object Detection,0,1,NA
+retinanet.4x4.fp32_-5ad42689cc8da2aa,Object Detection,0,1,NA
+retinanet.4x4.fp32_-649fc4b2623178f0,Object Detection,0,1,NA
+retinanet.4x4.fp32_-6fb2863677b2d5b9,Object Detection,0,1,NA
+retinanet.4x4.fp32_-75cbfa9e9c4cb97c,Object Detection,0,1,NA
+retinanet.4x4.fp32_-d1e20f024e7ec83,Object Detection,0,1,NA
+retinanet.4x4.fp32_10116dd9b1612281,Object Detection,0,1,NA
+retinanet.4x4.fp32_12e80f01a07b823e,Object Detection,0,1,NA
+retinanet.4x4.fp32_15c8ed14770f4c5e,Object Detection,0,1,NA
+retinanet.4x4.fp32_20357ec1357a420c,Object Detection,0,1,NA
+retinanet.4x4.fp32_31749029e5c524f,Object Detection,1,1,1.0
+retinanet.4x4.fp32_3293afcf18395c1c,Object Detection,0,1,NA
+retinanet.4x4.fp32_32c0bae0021a429f,Object Detection,0,1,NA
+retinanet.4x4.fp32_346f3de6a1abfcd4,Object Detection,0,1,NA
+retinanet.4x4.fp32_46806cc7f08cef96,Object Detection,0,1,NA
+retinanet.4x4.fp32_4e2a558aa11b6ddc,Object Detection,0,1,NA
+retinanet.4x4.fp32_5045ab5a5565be70,Object Detection,0,1,NA
+retinanet.4x4.fp32_573ad3408f2497b0,Object Detection,0,1,NA
+retinanet.4x4.fp32_626afa1f6d2dbaa5,Object Detection,0,1,NA
+retinanet.4x4.fp32_6645347af1527bc9,Object Detection,1,1,1.0
+retinanet.4x4.fp32_6c60e1d4fa01b98b,Object Detection,0,1,NA
+retinanet.4x4.fp32_7402c137c44d0df0,Object Detection,0,1,NA
+retinanet.4x4.fp32_7550aea358b8137c,Object Detection,0,1,NA
+retinanet.4x4.fp32_75680c7f3124a84f,Object Detection,0,1,NA
+retinanet.4x4.fp32_7606fbd5a7cee94b,Object Detection,0,1,NA
+retinanet.4x4.fp32_789f25d9d863c57e,Object Detection,1,1,1.0
+retinanet.4x4.fp32_7acd36f9eb71f842,Object Detection,0,1,NA
+retinanet.4x4.fp32_f0bc21c1a458494,Object Detection,0,1,NA
+shapemask.4x4.fp32_-1122bac1d8e1459d,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-18f06887784e046b,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-1af36d54b2a73a3e,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-1b1c5156536a3914,Object Detection,0,1,NA
+shapemask.4x4.fp32_-25c355fe15539ded,Object Detection,0,1,NA
+shapemask.4x4.fp32_-2810a8cc771d46e4,Object Detection,0,1,NA
+shapemask.4x4.fp32_-2bd1179648828778,Object Detection,0,1,NA
+shapemask.4x4.fp32_-33b9a436563b1fbd,Object Detection,0,1,NA
+shapemask.4x4.fp32_-34024f418bd2fa53,Object Detection,0,1,NA
+shapemask.4x4.fp32_-35d89f8b1485ef4d,Object Detection,0,1,NA
+shapemask.4x4.fp32_-36436bb12f4166,Object Detection,0,1,NA
+shapemask.4x4.fp32_-36c077d410f07b05,Object Detection,0,1,NA
+shapemask.4x4.fp32_-4545ec997ef148e4,Object Detection,0,1,NA
+shapemask.4x4.fp32_-498bf58ceef73319,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-498da473591fc92c,Object Detection,0,1,NA
+shapemask.4x4.fp32_-4e42b56735de808a,Object Detection,0,1,NA
+shapemask.4x4.fp32_-50f81e62fadfa97e,Object Detection,0,1,NA
+shapemask.4x4.fp32_-56ad4f1e628dec34,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-58949a7c82794a2d,Object Detection,0,1,NA
+shapemask.4x4.fp32_-5ad42689cc8da2aa,Object Detection,0,1,NA
+shapemask.4x4.fp32_-5bcc686542fd20eb,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-6108c995dd893814,Object Detection,1,1,1.0
+shapemask.4x4.fp32_-649fc4b2623178f0,Object Detection,0,1,NA
+shapemask.4x4.fp32_-6b0761047e64b10b,Object Detection,0,1,NA
+shapemask.4x4.fp32_-6fb2863677b2d5b9,Object Detection,0,1,NA
+shapemask.4x4.fp32_-75cbfa9e9c4cb97c,Object Detection,0,1,NA
+shapemask.4x4.fp32_-d1e20f024e7ec83,Object Detection,0,1,NA
+shapemask.4x4.fp32_10116dd9b1612281,Object Detection,0,1,NA
+shapemask.4x4.fp32_10d1fdc796bc6adb,Object Detection,1,1,1.0
+shapemask.4x4.fp32_12e80f01a07b823e,Object Detection,0,1,NA
+shapemask.4x4.fp32_15034e2e043d579a,Object Detection,0,1,NA
+shapemask.4x4.fp32_15c8ed14770f4c5e,Object Detection,0,1,NA
+shapemask.4x4.fp32_20357ec1357a420c,Object Detection,0,1,NA
+shapemask.4x4.fp32_2ebccfe8b36d83d5,Object Detection,0,1,NA
+shapemask.4x4.fp32_31749029e5c524f,Object Detection,1,1,1.0
+shapemask.4x4.fp32_3293afcf18395c1c,Object Detection,0,1,NA
+shapemask.4x4.fp32_32c0bae0021a429f,Object Detection,0,1,NA
+shapemask.4x4.fp32_346f3de6a1abfcd4,Object Detection,0,1,NA
+shapemask.4x4.fp32_3931ac521e4d166b,Object Detection,0,1,NA
+shapemask.4x4.fp32_3ab80058dcd4be0c,Object Detection,0,1,NA
+shapemask.4x4.fp32_3b69e9ff7368ac91,Object Detection,0,1,NA
+shapemask.4x4.fp32_46806cc7f08cef96,Object Detection,0,1,NA
+shapemask.4x4.fp32_4e2a558aa11b6ddc,Object Detection,0,1,NA
+shapemask.4x4.fp32_5045ab5a5565be70,Object Detection,0,1,NA
+shapemask.4x4.fp32_50c6f60eed82585b,Object Detection,1,1,1.0
+shapemask.4x4.fp32_52ca2f733a2de93d,Object Detection,0,1,NA
+shapemask.4x4.fp32_56b0f032e749e5c,Object Detection,0,1,NA
+shapemask.4x4.fp32_573ad3408f2497b0,Object Detection,0,1,NA
+shapemask.4x4.fp32_57fb3ad0a4f89f1d,Object Detection,1,1,1.0
+shapemask.4x4.fp32_58abbb7b570ef673,Object Detection,0,1,NA
+shapemask.4x4.fp32_5fdde1397e99e6c9,Object Detection,1,1,1.0
+shapemask.4x4.fp32_626afa1f6d2dbaa5,Object Detection,0,1,NA
+shapemask.4x4.fp32_626d0f5a36fbc4ef,Object Detection,0,1,NA
+shapemask.4x4.fp32_6645347af1527bc9,Object Detection,1,1,1.0
+shapemask.4x4.fp32_6c60e1d4fa01b98b,Object Detection,0,1,NA
+shapemask.4x4.fp32_6d3d51f1b76a2ab3,Object Detection,0,1,NA
+shapemask.4x4.fp32_7402c137c44d0df0,Object Detection,0,1,NA
+shapemask.4x4.fp32_7550aea358b8137c,Object Detection,0,1,NA
+shapemask.4x4.fp32_75680c7f3124a84f,Object Detection,0,1,NA
+shapemask.4x4.fp32_7606fbd5a7cee94b,Object Detection,0,1,NA
+shapemask.4x4.fp32_789f25d9d863c57e,Object Detection,1,1,1.0
+shapemask.4x4.fp32_78a57186f33c1d84,Object Detection,0,1,NA
+shapemask.4x4.fp32_7acd36f9eb71f842,Object Detection,0,1,NA
+shapemask.4x4.fp32_e42c22837e4c6a9,Object Detection,0,1,NA
+shapemask.4x4.fp32_f0bc21c1a458494,Object Detection,0,1,NA
+tf2_bert_pretrain_dynamic_batch_size_-1972c148bcabec74,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_-1fafb2b99650913,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_batch_size_-3e30946e9f3e7381,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_-43ee0987c5036b88,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_-4b19c044fdba962f,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_-94527e11dc72399,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_17a8e902f69e433f,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_batch_size_29da0b1da765f664,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_317378e13c1e16c7,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_batch_size_4235885105a43ec2,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_4a412ccfebbf4a5c,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_519925e8050989a0,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_batch_size_675b27755cb7aa43,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_batch_size_6a78964961a92e4e,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_-1972c148bcabec74,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_-51f5a40ac06e51cc,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_-560583be2c66ff54,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_-7b643fa5bd9d75ad,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_-7e2329caba8697c,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_17a8e902f69e433f,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_sequence_length_348c57f50ccbf79a,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_sequence_length_4a412ccfebbf4a5c,BERT Variants,1,1,1.0
+tf2_bert_pretrain_dynamic_sequence_length_6b91a3ff42eab412,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_sequence_length_736410ae70a4ddca,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_sequence_length_9f9b7247c6cd614,BERT Variants,0,1,NA
+tf2_bert_pretrain_dynamic_sequence_length_a6a08f362c38143,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_-2aad1e5f2e392bac,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_-375a20232a97a35a,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_-48c3a75dd1fe19e5,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_-4b19c044fdba962f,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_11906e47db2fd87a,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_353817de78dac154,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_442461401d285144,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_52ef6510fc02583a,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_5dc4052dbd25149f,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_6a78964961a92e4e,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_6b2e0524153d3f3,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_6ce48a4645fbfa92,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_71ebd4c321ce6687,BERT Variants,0,1,NA
+tf2_bert_squad_dynamic_b10c9570c7dc78f,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_bf35f094a54dc39,BERT Variants,1,1,1.0
+tf2_bert_squad_dynamic_f4f19f7e3f519b7,BERT Variants,0,1,NA
+transformer.2x2.fp32_-424a72805385785c,Transformer Variants,1,1,1.0
+transformer.2x2.fp32_-7975c007246f97bb,Transformer Variants,0,1,NA
+transformer.2x2.fp32_-7d56db768b71a479,Transformer Variants,0,1,NA
+transformer.2x2.fp32_242224202789666d,Transformer Variants,0,1,NA
+transformer.2x2.fp32_34b9f2ac05148cd,Transformer Variants,1,1,1.0
+transformer.2x2.fp32_565abf6b11a4d7c,Transformer Variants,1,1,1.0
+transformer.2x2.fp32_c8c87b9e6ea9952,Transformer Variants,0,1,NA
+transformer.4x4.bf16_-323b71e788927366,Transformer Variants,1,1,1.0
+transformer.4x4.bf16_-36e6a481ebfecf33,Transformer Variants,1,1,1.0
+transformer.4x4.bf16_-4602d38abd8188c,Transformer Variants,1,1,1.0
+transformer.4x4.bf16_-5acd9aa37289cd3,Transformer Variants,0,1,NA
+transformer.4x4.bf16_-747a4a7ddbe71dfa,Transformer Variants,0,1,NA
+transformer.4x4.bf16_11ce6fb9ab1b7a86,Transformer Variants,1,1,1.0
+transformer.4x4.bf16_1a9daba2bbecf9e1,Transformer Variants,0,1,NA
+transformer.4x4.bf16_2f2729b198efe386,Transformer Variants,0,1,NA
+transformer.4x4.bf16_2fa83d92516f4834,Transformer Variants,0,1,NA
+transformer.4x4.fp16_-424a72805385785c,Transformer Variants,1,1,1.0
+transformer.4x4.fp16_-7975c007246f97bb,Transformer Variants,0,1,NA
+transformer.4x4.fp16_-7d56db768b71a479,Transformer Variants,0,1,NA
+transformer.4x4.fp16_242224202789666d,Transformer Variants,0,1,NA
+transformer.4x4.fp16_34b9f2ac05148cd,Transformer Variants,1,1,1.0
+transformer.4x4.fp16_565abf6b11a4d7c,Transformer Variants,1,1,1.0
+transformer.4x4.fp16_c8c87b9e6ea9952,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_-424a72805385785c,Transformer Variants,1,1,1.0
+transformer.4x4.fp32.performance_-75c3e36491b9cd1c,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_12e1502dd6915f61,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_13af6e3c434f5f22,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_15d4e1b88303b4e,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_23f88b1cc9192a40,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_34b9f2ac05148cd,Transformer Variants,1,1,1.0
+transformer.4x4.fp32.performance_4b5273c9e97f9c2f,Transformer Variants,0,1,NA
+transformer.4x4.fp32.performance_52339d913bbbeb43,Transformer Variants,1,1,1.0
+transformer.4x4.fp32.performance_c8c87b9e6ea9952,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_-1ac13a04c65a02cc,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_-29bacbee1d5062ea,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_-32a5cc21690f145c,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_-36d1703a7564dea8,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_-3f56a3a6c03ea3c3,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_-40cab11815ebe2c3,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_-4a12e89ab1f54328,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_-4d87ccc753e5f451,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_-566f2a870aaf9bce,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_-cf0129f8673cdd7,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_276df3c46e898b3b,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_289d3d570b0a46ac,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_29996563543b95cb,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_32608d383c0ac56d,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_36a6362671734770,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_38e0cc5e0fd5e069,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_4362c413bb9135da,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_4d6faeab780f5369,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_57fa3ca6fc82d7ca,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_59dc88a3a4fa8ea4,Transformer Variants,0,1,NA
+transformer_tf2_dynamic_shape_6cf1b65cda65f062,Transformer Variants,1,1,1.0
+transformer_tf2_dynamic_shape_7fc1f6a64294d3cb,Transformer Variants,0,1,NA
+trax_lsh_attention_-2a4bf5cabe4878f5,Transformer Variants,0,1,NA
+trax_lsh_attention_1f0865e5ba54c350,Transformer Variants,0,1,NA
+xception_imagenet_-4d7d617d677e1111,Other Vision Models,0,1,NA
+xception_imagenet_-5e0e198492352fb9,Other Vision Models,1,1,1.0
+xception_imagenet_18b12d3f2a257b62,Other Vision Models,0,1,NA
+xception_imagenet_1cb722963620bed6,Other Vision Models,1,1,1.0
+xception_imagenet_2ac555bba71bb04c,Other Vision Models,1,1,1.0
+xception_imagenet_4c03e48eccabc934,Other Vision Models,1,1,1.0
+xception_imagenet_754825b353c7974f,Other Vision Models,1,1,1.0

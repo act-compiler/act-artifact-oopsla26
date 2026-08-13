@@ -1,0 +1,14 @@
+name: chipyard
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - wget=1.21.4
+  - pip
+  # conda-lock 1.4 imports pkg_resources, which current setuptools no longer ships
+  - setuptools=69.5.1
+  - requests=2.32.2
+  - pip:
+    # chipyard's build-setup.sh drives conda-lock to materialise its own .conda-env
+    - conda-lock==1.4

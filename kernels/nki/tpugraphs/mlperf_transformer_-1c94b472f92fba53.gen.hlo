@@ -1,0 +1,28 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[128,128],f32[128,128],f32[1,128],pred[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.3 = f32[1,128] parameter(0)
+  Arg_0.6 = f32[1,128] parameter(1)
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  Arg_0.2 = f32[128,128] parameter(2)
+  Arg_0.11 = f32[1,128] parameter(3)
+  broadcast.7 = f32[128,128] broadcast(Arg_0.6), dimensions={0,1}
+  multiply.5 = f32[128,128] multiply(Arg_0.2, broadcast.4)
+  broadcast.12 = f32[128,128] broadcast(Arg_0.11), dimensions={0,1}
+  Arg_0.10 = f32[128,128] parameter(4)
+  multiply.8 = f32[128,128] multiply(multiply.5, broadcast.7)
+  Arg_0.1 = f32[128,128] parameter(5)
+  Arg_0.15 = f32[1,128] parameter(6)
+  multiply.13 = f32[128,128] multiply(Arg_0.10, broadcast.12)
+  add.9 = f32[128,128] add(Arg_0.1, multiply.8)
+  constant.18 = f32[1,128] constant(4)
+  broadcast.16 = f32[128,128] broadcast(Arg_0.15), dimensions={0,1}
+  add.14 = f32[128,128] add(add.9, multiply.13)
+  constant.21 = f32[1,128] constant(4)
+  broadcast.19 = f32[128,128] broadcast(constant.18), dimensions={0,1}
+  add.17 = f32[128,128] add(add.14, broadcast.16)
+  Arg_0.0 = pred[128,128] parameter(7)
+  broadcast.22 = f32[128,128] broadcast(constant.21), dimensions={0,1}
+  select.20 = f32[128,128] select(Arg_0.0, add.17, broadcast.19)
+  ROOT multiply.23 = f32[128,128] multiply(select.20, broadcast.22)
+}

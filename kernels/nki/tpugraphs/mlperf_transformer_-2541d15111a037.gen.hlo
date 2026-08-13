@@ -1,0 +1,13 @@
+HloModule xla_computation_unknown, entry_computation_layout={(u8[1,128])->pred[128,128]}
+
+ENTRY main.1 {
+  Arg_0.4 = u8[1,128] parameter(0)
+  constant.0 = u32[1,128] constant(4)
+  broadcast.5 = u8[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  iota.2 = u32[128,128] iota(), iota_dimension=0
+  broadcast.1 = u32[128,128] broadcast(constant.0), dimensions={0,1}
+  convert.6 = u32[128,128] convert(broadcast.5)
+  shift-left.3 = u32[128,128] shift-left(broadcast.1, iota.2)
+  and.7 = u32[128,128] and(shift-left.3, convert.6)
+  ROOT convert.8 = pred[128,128] convert(and.7)
+}

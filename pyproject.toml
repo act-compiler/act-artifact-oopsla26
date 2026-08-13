@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "act-artifact"
+version = "1.2"
+description = "ACT: Automatically Generating Compiler Backends from Tensor Accelerator ISA Descriptions"
+requires-python = ">=3.10"
+dependencies = [
+    "antlr4-python3-runtime==4.9.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["act*"]
+
+[tool.setuptools.package-data]
+"act" = [
+    "templates/*.txt",
+    "generic/*.rs",
+    "generic/*.toml",
+    "generic/Cargo.lock",
+    "generic/cpp/**/*.h",
+    "generic/cpp/**/*.cc",
+    "generic/cpp/**/CMakeLists.txt",
+    "generic/python/**/*.py",
+    "generic/src/**/*.rs",
+    "generic/src/**/*.txt",
+]
+"act.taidl.antlr4" = ["*.g4", "*.interp", "*.tokens"]

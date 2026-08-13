@@ -1,0 +1,8 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[128,256],f32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.1 = f32[128,256] parameter(0)
+  slice.2 = f32[128,128] slice(Arg_0.1), slice={[0:128:1], [0:128:1]}
+  Arg_0.0 = f32[128,128] parameter(1)
+  ROOT add.3 = f32[128,128] add(Arg_0.0, slice.2)
+}

@@ -1,0 +1,10 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],pred[1,128],f32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.2 = f32[1,128] parameter(0)
+  Arg_0.0 = pred[1,128] parameter(1)
+  Arg_0.4 = f32[128,128] parameter(2)
+  broadcast.3 = f32[128,128] broadcast(Arg_0.2), dimensions={0,1}
+  broadcast.1 = pred[128,128] broadcast(Arg_0.0), dimensions={0,1}
+  ROOT select.5 = f32[128,128] select(broadcast.1, broadcast.3, Arg_0.4)
+}

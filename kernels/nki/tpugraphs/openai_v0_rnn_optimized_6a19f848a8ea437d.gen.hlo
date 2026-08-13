@@ -1,0 +1,33 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],s32[1,128],f32[128,128],f32[1,128],f32[1,128])->f32[128]}
+
+reduce_add_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.16 = f32[1,128] parameter(0)
+  Arg_0.5 = s32[1,128] parameter(1)
+  broadcast.17 = f32[128,128] broadcast(Arg_0.16), dimensions={0,1}
+  Arg_0.15 = f32[128,128] parameter(2)
+  constant.11 = f32[1,128] constant(4)
+  constant.9 = f32[1,128] constant(4)
+  iota.7 = s32[128,128] iota(), iota_dimension=0
+  broadcast.6 = s32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  Arg_0.20 = f32[1,128] parameter(3)
+  subtract.18 = f32[128,128] subtract(Arg_0.15, broadcast.17)
+  broadcast.12 = f32[128,128] broadcast(constant.11), dimensions={0,1}
+  broadcast.10 = f32[128,128] broadcast(constant.9), dimensions={0,1}
+  compare.8 = pred[128,128] compare(broadcast.6, iota.7), direction=LT
+  Arg_0.3 = f32[1,128] parameter(4)
+  broadcast.21 = f32[128,128] broadcast(Arg_0.20), dimensions={0,1}
+  exponential.19 = f32[128,128] exponential(subtract.18)
+  select.13 = f32[128,128] select(compare.8, broadcast.10, broadcast.12)
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  divide.22 = f32[128,128] divide(exponential.19, broadcast.21)
+  multiply.14 = f32[128,128] multiply(broadcast.4, select.13)
+  multiply.23 = f32[128,128] multiply(multiply.14, divide.22)
+  reduce_init_24 = f32[] constant(0)
+  ROOT reduce.24 = f32[128] reduce(multiply.23, reduce_init_24), dimensions={1}, to_apply=reduce_add_f32
+}

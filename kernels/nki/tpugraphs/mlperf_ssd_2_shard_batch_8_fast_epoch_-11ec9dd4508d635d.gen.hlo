@@ -1,0 +1,73 @@
+HloModule xla_computation_unknown, entry_computation_layout={(s32[1,128],f32[128,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  constant.12 = s32[1,128] constant(4)
+  broadcast.13 = s32[128,128] broadcast(constant.12), dimensions={0,1}
+  iota.11 = s32[128,128] iota(), iota_dimension=0
+  Arg_0.9 = s32[1,128] parameter(0)
+  Arg_0.0 = f32[128,128] parameter(1)
+  constant.2 = f32[1,128] constant(4)
+  constant.16 = f32[1,128] constant(4)
+  add.14 = s32[128,128] add(iota.11, broadcast.13)
+  broadcast.10 = s32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  convert.1 = f32[128,128] convert(Arg_0.0)
+  broadcast.3 = f32[128,128] broadcast(constant.2), dimensions={0,1}
+  broadcast.17 = f32[128,128] broadcast(constant.16), dimensions={0,1}
+  compare.15 = pred[128,128] compare(broadcast.10, add.14), direction=LT
+  negate.38 = f32[128,128] negate(convert.1)
+  compare.4 = pred[128,128] compare(convert.1, broadcast.3), direction=LT
+  select.18 = f32[128,128] select(compare.15, broadcast.3, broadcast.17)
+  constant.20 = f32[1,128] constant(4)
+  constant.7 = f32[1,128] constant(4)
+  select.39 = f32[128,128] select(compare.4, convert.1, negate.38)
+  subtract.22 = f32[128,128] subtract(broadcast.17, select.18)
+  broadcast.21 = f32[128,128] broadcast(constant.20), dimensions={0,1}
+  broadcast.8 = f32[128,128] broadcast(constant.7), dimensions={0,1}
+  exponential.40 = f32[128,128] exponential(select.39)
+  multiply.51 = f32[128,128] multiply(convert.1, select.18)
+  select.50 = f32[128,128] select(compare.4, convert.1, broadcast.3)
+  multiply.23 = f32[128,128] multiply(broadcast.21, subtract.22)
+  multiply.19 = f32[128,128] multiply(broadcast.8, select.18)
+  Arg_0.5 = f32[1,128] parameter(2)
+  logistic.26 = f32[128,128] logistic(convert.1)
+  log-plus-one.53 = f32[128,128] log-plus-one(exponential.40)
+  subtract.52 = f32[128,128] subtract(select.50, multiply.51)
+  add.24 = f32[128,128] add(multiply.19, multiply.23)
+  broadcast.6 = f32[128,128] broadcast(Arg_0.5), dimensions={0,1}
+  subtract.28 = f32[128,128] subtract(broadcast.17, logistic.26)
+  constant.56 = f32[1,128] constant(4)
+  add.54 = f32[128,128] add(subtract.52, log-plus-one.53)
+  multiply.25 = f32[128,128] multiply(broadcast.6, add.24)
+  multiply.29 = f32[128,128] multiply(subtract.22, subtract.28)
+  multiply.27 = f32[128,128] multiply(select.18, logistic.26)
+  broadcast.57 = f32[128,128] broadcast(constant.56), dimensions={0,1}
+  multiply.55 = f32[128,128] multiply(multiply.25, add.54)
+  add.30 = f32[128,128] add(multiply.27, multiply.29)
+  multiply.58 = f32[128,128] multiply(multiply.55, broadcast.57)
+  subtract.31 = f32[128,128] subtract(broadcast.17, add.30)
+  multiply.59 = f32[128,128] multiply(subtract.31, multiply.58)
+  add.41 = f32[128,128] add(broadcast.17, exponential.40)
+  multiply.32 = f32[128,128] multiply(subtract.31, subtract.31)
+  negate.60 = f32[128,128] negate(multiply.59)
+  divide.42 = f32[128,128] divide(broadcast.17, add.41)
+  multiply.33 = f32[128,128] multiply(multiply.25, multiply.32)
+  multiply.62 = f32[128,128] multiply(subtract.22, negate.60)
+  multiply.43 = f32[128,128] multiply(multiply.33, divide.42)
+  negate.35 = f32[128,128] negate(multiply.33)
+  negate.63 = f32[128,128] negate(multiply.62)
+  multiply.61 = f32[128,128] multiply(select.18, negate.60)
+  multiply.44 = f32[128,128] multiply(exponential.40, multiply.43)
+  multiply.36 = f32[128,128] multiply(select.18, negate.35)
+  select.34 = f32[128,128] select(compare.4, broadcast.3, multiply.33)
+  add.64 = f32[128,128] add(multiply.61, negate.63)
+  select.47 = f32[128,128] select(compare.4, broadcast.3, multiply.44)
+  select.45 = f32[128,128] select(compare.4, broadcast.3, multiply.44)
+  add.37 = f32[128,128] add(select.34, multiply.36)
+  multiply.65 = f32[128,128] multiply(logistic.26, add.64)
+  negate.48 = f32[128,128] negate(select.47)
+  add.46 = f32[128,128] add(add.37, select.45)
+  multiply.66 = f32[128,128] multiply(subtract.28, multiply.65)
+  add.49 = f32[128,128] add(add.46, negate.48)
+  add.67 = f32[128,128] add(add.49, multiply.66)
+  ROOT convert.68 = f32[128,128] convert(add.67)
+}

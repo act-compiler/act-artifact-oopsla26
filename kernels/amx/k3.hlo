@@ -1,0 +1,11 @@
+HloModule k3_module, entry_computation_layout={(f32[32], f32[14,4])->f32[14,32]}
+
+ENTRY main {
+  A = f32[32] parameter(0)
+  B = f32[14,4] parameter(1)
+  reshape.0 = f32[32,1] reshape(A)
+  slice.1 = f32[14,1] slice(B), slice={[0:14], [0:1]}
+  transpose.2 = f32[1,14] transpose(slice.1), dimensions={1,0}
+  dot.3 = f32[32,14] dot(reshape.0, transpose.2)
+  ROOT transpose.4 = f32[14,32]{:T(14,16)} transpose(dot.3), dimensions={1,0}
+}

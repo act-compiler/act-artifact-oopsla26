@@ -1,0 +1,11 @@
+HloModule k1, entry_computation_layout={(u8[32,64], s8[32,64])->s32[32,32]}
+
+ENTRY main {
+  A = u8[32,64] parameter(0)
+  B = s8[32,64]{:T(16,4)} parameter(1)
+
+  convert.0 = s32[32,64] convert(A)
+  transpose.1 = s8[64,32] transpose(B), dimensions={1,0}
+  convert.2 = s32[64,32] convert(transpose.1)
+  ROOT dot.3 = s32[32,32]{:T(16,16)} dot(convert.0, convert.2)
+}

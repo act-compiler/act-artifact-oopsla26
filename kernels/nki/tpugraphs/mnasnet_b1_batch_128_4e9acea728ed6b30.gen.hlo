@@ -1,0 +1,45 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[1,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.27 = f32[1,128] parameter(0)
+  Arg_0.14 = f32[1,128] parameter(1)
+  Arg_0.30 = f32[1,128] parameter(2)
+  broadcast.28 = f32[128,128] broadcast(Arg_0.27), dimensions={0,1}
+  Arg_0.26 = f32[128,128] parameter(3)
+  Arg_0.17 = f32[1,128] parameter(4)
+  broadcast.15 = f32[128,128] broadcast(Arg_0.14), dimensions={0,1}
+  Arg_0.13 = f32[128,128] parameter(5)
+  Arg_0.1 = f32[1,128] parameter(6)
+  Arg_0.33 = f32[1,128] parameter(7)
+  broadcast.31 = f32[128,128] broadcast(Arg_0.30), dimensions={0,1}
+  subtract.29 = f32[128,128] subtract(Arg_0.26, broadcast.28)
+  Arg_0.20 = f32[1,128] parameter(8)
+  broadcast.18 = f32[128,128] broadcast(Arg_0.17), dimensions={0,1}
+  subtract.16 = f32[128,128] subtract(Arg_0.13, broadcast.15)
+  Arg_0.4 = f32[1,128] parameter(9)
+  broadcast.2 = f32[128,128] broadcast(Arg_0.1), dimensions={0,1}
+  Arg_0.0 = f32[128,128] parameter(10)
+  Arg_0.36 = f32[1,128] parameter(11)
+  broadcast.34 = f32[128,128] broadcast(Arg_0.33), dimensions={0,1}
+  multiply.32 = f32[128,128] multiply(subtract.29, broadcast.31)
+  Arg_0.23 = f32[1,128] parameter(12)
+  broadcast.21 = f32[128,128] broadcast(Arg_0.20), dimensions={0,1}
+  multiply.19 = f32[128,128] multiply(subtract.16, broadcast.18)
+  Arg_0.7 = f32[1,128] parameter(13)
+  broadcast.5 = f32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  subtract.3 = f32[128,128] subtract(Arg_0.0, broadcast.2)
+  broadcast.37 = f32[128,128] broadcast(Arg_0.36), dimensions={0,1}
+  multiply.35 = f32[128,128] multiply(multiply.32, broadcast.34)
+  broadcast.24 = f32[128,128] broadcast(Arg_0.23), dimensions={0,1}
+  multiply.22 = f32[128,128] multiply(multiply.19, broadcast.21)
+  Arg_0.10 = f32[1,128] parameter(14)
+  broadcast.8 = f32[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  multiply.6 = f32[128,128] multiply(subtract.3, broadcast.5)
+  add.38 = f32[128,128] add(multiply.35, broadcast.37)
+  add.25 = f32[128,128] add(multiply.22, broadcast.24)
+  broadcast.11 = f32[128,128] broadcast(Arg_0.10), dimensions={0,1}
+  multiply.9 = f32[128,128] multiply(multiply.6, broadcast.8)
+  add.39 = f32[128,128] add(add.25, add.38)
+  add.12 = f32[128,128] add(multiply.9, broadcast.11)
+  ROOT add.40 = f32[128,128] add(add.12, add.39)
+}

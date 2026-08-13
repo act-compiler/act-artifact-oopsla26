@@ -1,0 +1,16 @@
+kernel,class,act_cycles,baseline_cycles
+AxB+C,supported,348,348
+AxB,supported,293,293
+A+B,supported,192,192
+A+B+C,composite,264,380
+A+B+C+D,composite,294,519
+AxB+AxC,composite,390,575
+AxB+C+D,composite,405,529
+AxBxC,composite,390,526
+AxBxC+A,composite,382,528
+AxBxC+D,composite,410,545
+AxBxCxA,composite,444,749
+AxBxCxD,composite,464,768
+broadcast,not supported,222,230
+reverse,not supported,264,324
+reduce,not supported,226,1555

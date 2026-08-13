@@ -1,0 +1,26 @@
+HloModule xla_computation_unknown, entry_computation_layout={(u32[128,128],u32[128,128],u32[1,128])->u32[128,128]}
+
+ENTRY main.1 {
+  constant.6 = u32[1,128] constant(4)
+  constant.3 = u32[1,128] constant(4)
+  broadcast.7 = u32[128,128] broadcast(constant.6), dimensions={0,1}
+  Arg_0.1 = u32[128,128] parameter(0)
+  broadcast.4 = u32[128,128] broadcast(constant.3), dimensions={0,1}
+  shift-right-logical.8 = u32[128,128] shift-right-logical(Arg_0.1, broadcast.7)
+  shift-left.5 = u32[128,128] shift-left(Arg_0.1, broadcast.4)
+  Arg_0.0 = u32[128,128] parameter(1)
+  or.9 = u32[128,128] or(shift-left.5, shift-right-logical.8)
+  add.2 = u32[128,128] add(Arg_0.0, Arg_0.1)
+  xor.10 = u32[128,128] xor(add.2, or.9)
+  shift-right-logical.13 = u32[128,128] shift-right-logical(broadcast.4, xor.10)
+  shift-left.12 = u32[128,128] shift-left(broadcast.7, xor.10)
+  Arg_0.16 = u32[1,128] parameter(2)
+  or.14 = u32[128,128] or(shift-left.12, shift-right-logical.13)
+  add.11 = u32[128,128] add(add.2, xor.10)
+  constant.19 = u32[1,128] constant(4)
+  broadcast.17 = u32[128,128] broadcast(Arg_0.16), dimensions={0,1}
+  xor.15 = u32[128,128] xor(add.11, or.14)
+  broadcast.20 = u32[128,128] broadcast(constant.19), dimensions={0,1}
+  add.18 = u32[128,128] add(xor.15, broadcast.17)
+  ROOT add.21 = u32[128,128] add(add.18, broadcast.20)
+}

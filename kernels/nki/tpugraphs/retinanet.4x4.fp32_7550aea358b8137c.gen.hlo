@@ -1,0 +1,13 @@
+HloModule xla_computation_unknown, entry_computation_layout={(s32[128,128])->f32[128,128]}
+
+ENTRY main.1 {
+  constant.1 = s32[1,128] constant(4)
+  constant.6 = f32[1,128] constant(4)
+  constant.4 = f32[1,128] constant(4)
+  broadcast.2 = s32[128,128] broadcast(constant.1), dimensions={0,1}
+  Arg_0.0 = s32[128,128] parameter(0)
+  broadcast.7 = f32[128,128] broadcast(constant.6), dimensions={0,1}
+  broadcast.5 = f32[128,128] broadcast(constant.4), dimensions={0,1}
+  compare.3 = pred[128,128] compare(Arg_0.0, broadcast.2), direction=LT
+  ROOT select.8 = f32[128,128] select(compare.3, broadcast.5, broadcast.7)
+}

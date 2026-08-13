@@ -1,0 +1,31 @@
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+*.log
+*.pdf
+
+# Generated backend sources, build trees, binaries, and emitted assembly
+**/targets/
+**/backends/
+**/compiled_asm/
+
+# Per-run output written by full.sh
+plots/full_run_*/
+
+# Staging for the Gemmini simulator; what ships is in templates/ and baselines/.
+evaluation/gemmini/tests/*.c
+
+# Raw cycle counts of a sweep, folded into the run folder by collect_results.py
+evaluation/gemmini/results/
+
+# Dataset and tool scratch of the optional kernel regeneration; the corpora are tracked.
+kernels/setup/tpugraphs/data/
+kernels/setup/nnsmith/nnsmith_output/
+kernels/setup/nnsmith/outputs/

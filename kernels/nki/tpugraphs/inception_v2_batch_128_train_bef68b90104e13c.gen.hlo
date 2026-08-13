@@ -1,0 +1,37 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[128,256],f32[1,128],f32[1,128],f32[1,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.3 = f32[1,128] parameter(0)
+  Arg_0.6 = f32[1,128] parameter(1)
+  broadcast.4 = f32[128,128] broadcast(Arg_0.3), dimensions={0,1}
+  Arg_0.2 = f32[128,128] parameter(2)
+  Arg_0.9 = f32[1,128] parameter(3)
+  broadcast.7 = f32[128,128] broadcast(Arg_0.6), dimensions={0,1}
+  subtract.5 = f32[128,128] subtract(Arg_0.2, broadcast.4)
+  constant.12 = f32[1,128] constant(4)
+  broadcast.10 = f32[128,128] broadcast(Arg_0.9), dimensions={0,1}
+  multiply.8 = f32[128,128] multiply(subtract.5, broadcast.7)
+  broadcast.13 = f32[128,128] broadcast(constant.12), dimensions={0,1}
+  add.11 = f32[128,128] add(multiply.8, broadcast.10)
+  Arg_0.16 = f32[128,256] parameter(4)
+  maximum.14 = f32[128,128] maximum(add.11, broadcast.13)
+  Arg_0.25 = f32[1,128] parameter(5)
+  constant.19 = f32[1,128] constant(4)
+  slice.17 = f32[128,128] slice(Arg_0.16), slice={[0:128:1], [0:128:1]}
+  compare.15 = pred[128,128] compare(broadcast.13, maximum.14), direction=LT
+  Arg_0.28 = f32[1,128] parameter(6)
+  broadcast.26 = f32[128,128] broadcast(Arg_0.25), dimensions={0,1}
+  Arg_0.22 = f32[1,128] parameter(7)
+  broadcast.20 = f32[128,128] broadcast(constant.19), dimensions={0,1}
+  select.18 = f32[128,128] select(compare.15, broadcast.13, slice.17)
+  broadcast.29 = f32[128,128] broadcast(Arg_0.28), dimensions={0,1}
+  multiply.27 = f32[128,128] multiply(subtract.5, broadcast.26)
+  broadcast.23 = f32[128,128] broadcast(Arg_0.22), dimensions={0,1}
+  multiply.21 = f32[128,128] multiply(select.18, broadcast.20)
+  divide.30 = f32[128,128] divide(multiply.27, broadcast.29)
+  subtract.24 = f32[128,128] subtract(multiply.21, broadcast.23)
+  Arg_0.0 = f32[1,128] parameter(8)
+  subtract.31 = f32[128,128] subtract(subtract.24, divide.30)
+  broadcast.1 = f32[128,128] broadcast(Arg_0.0), dimensions={0,1}
+  ROOT multiply.32 = f32[128,128] multiply(broadcast.1, subtract.31)
+}

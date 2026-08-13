@@ -1,0 +1,30 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],f32[1,128],f32[128,128],f32[1,128],f32[1,128],f32[128,128])->f32[128]}
+
+reduce_add_f32 {
+  lhs = f32[] parameter(0)
+  rhs = f32[] parameter(1)
+  ROOT sum = f32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.4 = f32[1,128] parameter(0)
+  Arg_0.7 = f32[1,128] parameter(1)
+  broadcast.5 = f32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  Arg_0.3 = f32[128,128] parameter(2)
+  Arg_0.10 = f32[1,128] parameter(3)
+  broadcast.8 = f32[128,128] broadcast(Arg_0.7), dimensions={0,1}
+  subtract.6 = f32[128,128] subtract(Arg_0.3, broadcast.5)
+  Arg_0.13 = f32[1,128] parameter(4)
+  broadcast.11 = f32[128,128] broadcast(Arg_0.10), dimensions={0,1}
+  multiply.9 = f32[128,128] multiply(subtract.6, broadcast.8)
+  broadcast.14 = f32[128,128] broadcast(Arg_0.13), dimensions={0,1}
+  multiply.12 = f32[128,128] multiply(multiply.9, broadcast.11)
+  constant.18 = f32[1,128] constant(4)
+  Arg_0.16 = f32[128,128] parameter(5)
+  add.15 = f32[128,128] add(multiply.12, broadcast.14)
+  broadcast.19 = f32[128,128] broadcast(constant.18), dimensions={0,1}
+  add.17 = f32[128,128] add(add.15, Arg_0.16)
+  maximum.20 = f32[128,128] maximum(add.17, broadcast.19)
+  reduce_init_21 = f32[] constant(0)
+  ROOT reduce.21 = f32[128] reduce(maximum.20, reduce_init_21), dimensions={1}, to_apply=reduce_add_f32
+}

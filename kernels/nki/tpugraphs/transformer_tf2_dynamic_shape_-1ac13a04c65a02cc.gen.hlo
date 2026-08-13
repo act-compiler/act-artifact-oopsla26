@@ -1,0 +1,20 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[1,128],pred[1,128],f32[1,128],pred[1,128],f32[128,128],f32[128,128],f32[1,128])->f32[128,128]}
+
+ENTRY main.1 {
+  Arg_0.10 = f32[1,128] parameter(0)
+  Arg_0.8 = pred[1,128] parameter(1)
+  Arg_0.4 = f32[1,128] parameter(2)
+  Arg_0.2 = pred[1,128] parameter(3)
+  Arg_0.12 = f32[128,128] parameter(4)
+  broadcast.11 = f32[128,128] broadcast(Arg_0.10), dimensions={0,1}
+  broadcast.9 = pred[128,128] broadcast(Arg_0.8), dimensions={0,1}
+  Arg_0.6 = f32[128,128] parameter(5)
+  broadcast.5 = f32[128,128] broadcast(Arg_0.4), dimensions={0,1}
+  broadcast.3 = pred[128,128] broadcast(Arg_0.2), dimensions={0,1}
+  select.13 = f32[128,128] select(broadcast.9, broadcast.11, Arg_0.12)
+  select.7 = f32[128,128] select(broadcast.3, broadcast.5, Arg_0.6)
+  Arg_0.0 = f32[1,128] parameter(6)
+  subtract.14 = f32[128,128] subtract(select.7, select.13)
+  broadcast.1 = f32[128,128] broadcast(Arg_0.0), dimensions={0,1}
+  ROOT multiply.15 = f32[128,128] multiply(broadcast.1, subtract.14)
+}

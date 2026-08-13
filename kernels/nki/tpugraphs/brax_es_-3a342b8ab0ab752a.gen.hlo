@@ -1,0 +1,15 @@
+HloModule xla_computation_unknown, entry_computation_layout={(f32[128,128])->s32[128]}
+
+reduce_add_s32 {
+  lhs = s32[] parameter(0)
+  rhs = s32[] parameter(1)
+  ROOT sum = s32[] add(lhs, rhs)
+}
+
+ENTRY main.1 {
+  Arg_0.3 = f32[128,128] parameter(0)
+  constant.5 = s32[128,128] constant(2)
+  convert.4 = s32[128,128] convert(Arg_0.3)
+  reduce_init_6 = s32[] constant(0)
+  ROOT reduce.6 = s32[128] reduce(convert.4, reduce_init_6), dimensions={1}, to_apply=reduce_add_s32
+}
