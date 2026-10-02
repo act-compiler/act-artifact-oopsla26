@@ -1,5 +1,9 @@
 # ACT: Automatically Generating Compiler Backends from Tensor Accelerator ISA Descriptions
 
+![Badge: Artifact Available](badges/artifacts_available_v1_1.png)
+![Badge: Artifact Evaluated - Reusable](badges/artifacts_evaluated_reusable_v1_1.png)
+![Badge: Results - Reproduced](badges/results_reproduced_v1_1.png)
+
 This is the artifact for our paper on automatically generating sound and complete compiler backends for tensor accelerators from their ISA descriptions written in TAIDL.
 
 This artifact consists of ACT source code, TAIDL ISA definitions, input kernel benchmarks, and the necessary scripts to reproduce the evaluation results.
